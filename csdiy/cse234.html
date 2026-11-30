@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UCSD CSE234 · 面向机器学习的数据系统 · CS 自学指南 · 郝子鸣的学习档案</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../csdiy.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">/</span>郝子鸣的学习档案</a>
+    <nav aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../courses.html">课程</a>
+        <a href="../csdiy.html" aria-current="location">CS 自学指南</a>
+        <a href="../entertainment.html">书影音</a>
+        <a href="../about.html">关于</a>
+    </nav>
+  </header>
+<main id="main" class="guide-detail">
+  <p class="guide-back"><a href="../csdiy.html#ml-systems">← 机器学习系统</a></p>
+  <div class="guide-heading">
+    <span class="eyebrow">CS DIY / 机器学习系统</span>
+    <h1>UCSD CSE234 · 面向机器学习的数据系统</h1><p>UCSD CSE234: Data Systems for Machine Learning</p>
+    <p class="guide-byline">据 PKUFlyingPig 与社区贡献者的《CS 自学指南》整理。文中的学习体会来自原指南作者。</p>
+    <a class="guide-review-jump" href="#resource-update">查看资源更新</a>
+  </div>
+  <div class="guide-columns">
+    <article class="guide-prose" aria-label="UCSD CSE234 · 面向机器学习的数据系统">
+<h2 id="课程简介">课程简介</h2>
+<ul>
+<li>所属大学：UCSD</li>
+<li>先修要求：线性代数，深度学习，操作系统，计算机网络，分布式系统</li>
+<li>编程语言：Python, Triton</li>
+<li>课程难度：🌟🌟🌟</li>
+<li>预计学时：120小时</li>
+</ul>
+<p>本课程专注于设计一个全面的大语言模型(LLM)系统课程，作为设计高效LLM系统的入门介绍。</p>
+<p>课程可以更准确地分为三个部分（外加若干 guest lecture）：</p>
+<p>Part 1. 基础：现代深度学习与计算表示</p>
+<ul>
+<li>Modern DL 与计算图（computational graph / framework 基础）</li>
+<li>Autodiff 与 ML system 架构概览</li>
+<li>Tensor format、MatMul 深入与硬件加速器（accelerators）</li>
+</ul>
+<p>Part 2. 系统与性能优化：从 GPU Kernel 到编译与内存</p>
+<ul>
+<li>GPUs &amp; CUDA（含基本性能模型）</li>
+<li>GPU MatMul 与算子编译（operator compilation）</li>
+<li>Triton 编程、图优化与编译（graph optimization &amp; compilation）</li>
+<li>Memory（含训练/推理中的内存问题与技巧）</li>
+<li>Quantization（量化方法与系统落地）</li>
+</ul>
+<p>Part 3. LLM系统：训练与推理</p>
+<ul>
+<li>并行策略：模型并行、collective communication、intra-/inter-op、自动并行化</li>
+<li>LLM 基础：Transformer、Attention、MoE</li>
+<li>LLM 训练优化：FlashAttention 等</li>
+<li>LLM 推理：continuous batching、paged attention、disaggregated prefill/decoding</li>
+<li>Scaling law</li>
+</ul>
+<p>（Guest lectures：ML compiler、LLM pretraining/open science、fast inference、tool use &amp; agents 等，作为补充与扩展。）</p>
+<p>CSE234的最大特点在于非常专注于以LLM (LLM System)为核心应用场景，强调真实系统设计中的取舍与工程约束，而非停留在算法或 API 使用层面。课程作业通常需要直接面对性能瓶颈（如内存带宽、通信开销、kernel fusion 等），并通过 Triton 或系统级优化手段加以解决，对理解“为什么某些 LLM 系统设计是现在这个样子”非常有帮助。学习体验整体偏硬核，前期对系统与并行计算背景要求较高，自学时建议提前补齐 CUDA/并行编程与基础系统知识，否则在后半部分（尤其是 LLM 优化与推理相关内容）会明显感到陡峭的学习曲线。但一旦跟上节奏，这门课对从事 LLM Infra / ML Systems / AI Compiler 方向的同学具有很强的长期价值。</p>
+<h2 id="学习路线推荐">学习路线推荐</h2>
+<p>课程本身其实比较循序渐进，但是对于没有系统与并行计算背景的同学来说可能到第二部分会感觉稍微陡峭一点。课程最核心的部分其实是要花很多时间动手实现与优化系统，因此建议在读paper的时候就可以在Github上找一些相关的开源项目，动手实现相关的系统或者Kernel，加深理解。</p>
+<ul>
+<li>基础部分：建议配合 <a href="https://github.com/karpathy/micrograd">micrograd</a> 等开源项目一起学习</li>
+<li>系统与性能优化 &amp; LLM系统：建议配合 <a href="https://github.com/karpathy/nanoGPT">nanoGPT</a>, <a href="https://github.com/GeeeekExplorer/nano-vllm">nano-vllm</a> 等开源项目一起食用</li>
+</ul>
+<p>课程页面本身提供了一些知识与资源，可以参考：<a href="https://hao-ai-lab.github.io/cse234-w25/resources/#book-related-documentation-and-courses">Book related documentation and courses</a></p>
+<section class="guide-resource-update" aria-labelledby="resource-update">
+<h2 id="resource-update">资源更新</h2>
+<div class="guide-review-entry" data-reviewed-on="2026-11-30">
+<p class="guide-review-date">本站核查于 <time datetime="2026-11-30">2026 年 11 月 30 日</time></p>
+<ul>
+<li><a href="https://hao-ai-lab.github.io/cse234-w25/schedule/">UCSD CSE234 2025 年冬季教学日历</a><p>Hao Zhang 课程组按周列出阅读、机器学习系统主题和项目进度。</p></li>
+</ul>
+</div>
+</section><!-- end course resource review -->
+<h2 id="课程资源">课程资源</h2>
+<ul>
+<li>课程网站：<a href="https://hao-ai-lab.github.io/cse234-w25/">https://hao-ai-lab.github.io/cse234-w25/</a></li>
+<li>课程视频：<a href="https://hao-ai-lab.github.io/cse234-w25/">https://hao-ai-lab.github.io/cse234-w25/</a></li>
+<li>课程教材：<a href="https://hao-ai-lab.github.io/cse234-w25/resources/">https://hao-ai-lab.github.io/cse234-w25/resources/</a></li>
+<li>课程作业：<a href="https://hao-ai-lab.github.io/cse234-w25/assignments/">https://hao-ai-lab.github.io/cse234-w25/assignments/</a></li>
+</ul>
+<h2 id="资源汇总">资源汇总</h2>
+<p>所有课程内容都发布了对应的开源版本，但在线测评和作业参考答案部分尚未开源。</p>
+<h2 id="其他资源课程延伸">其他资源/课程延伸</h2>
+<ul>
+<li><a href="https://www.youtube.com/@GPUMODE">GPUMode</a>: 有非常多关于GPU Kernel / System的深度讲解。课程中提到的包括<a href="https://www.youtube.com/watch?v=tIPDwUepXcA">DistServe</a>, <a href="https://www.youtube.com/watch?v=VPslgC9piIw">FlashAttention</a>, <a href="https://www.youtube.com/watch?v=njgow_zaJMw">Triton</a> 都有很好的延伸</li>
+</ul>
+    </article>
+    <aside class="guide-outline" aria-label="本页目录"><h2>本页目录</h2><ul><li><a href="#%E8%AF%BE%E7%A8%8B%E7%AE%80%E4%BB%8B">课程简介</a></li><li><a href="#%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E6%8E%A8%E8%8D%90">学习路线推荐</a></li><li><a href="#resource-update">资源更新</a></li><li><a href="#%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%BA%90">课程资源</a></li><li><a href="#%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB">资源汇总</a></li><li><a href="#%E5%85%B6%E4%BB%96%E8%B5%84%E6%BA%90%E8%AF%BE%E7%A8%8B%E5%BB%B6%E4%BC%B8">其他资源/课程延伸</a></li><li><a href="../csdiy.html#ml-systems">返回机器学习系统目录</a></li></ul></aside>
+  </div>
+  <p class="guide-source"><a href="https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CSE234/">在 CSDIY 阅读原文</a> · <a href="https://github.com/PKUFlyingPig/cs-self-learning">原项目与贡献者</a> · <a href="./LICENSE.txt">MIT 许可</a></p>
+  <div class="guide-neighbors" aria-label="同主题课程"><a href="mlc.html">上一门 · MLC · 机器学习编译</a></div>
+</main>
+  <footer>郝子鸣 · 个人学习记录<span lang="en">STUDY ARCHIVE</span></footer>
+</div>
+</body>
+</html>

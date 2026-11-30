@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>上海交通大学 · 编译原理 · CS 自学指南 · 郝子鸣的学习档案</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../csdiy.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">/</span>郝子鸣的学习档案</a>
+    <nav aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../courses.html">课程</a>
+        <a href="../csdiy.html" aria-current="location">CS 自学指南</a>
+        <a href="../entertainment.html">书影音</a>
+        <a href="../about.html">关于</a>
+    </nav>
+  </header>
+<main id="main" class="guide-detail">
+  <p class="guide-back"><a href="../csdiy.html#compilers">← 编译原理</a></p>
+  <div class="guide-heading">
+    <span class="eyebrow">CS DIY / 编译原理</span>
+    <h1>上海交通大学 · 编译原理</h1><p>SJTU 编译原理</p>
+    <p class="guide-byline">据 PKUFlyingPig 与社区贡献者的《CS 自学指南》整理。文中的学习体会来自原指南作者。</p>
+    <a class="guide-review-jump" href="#resource-update">查看资源更新</a>
+  </div>
+  <div class="guide-columns">
+    <article class="guide-prose" aria-label="上海交通大学 · 编译原理">
+<h2 id="课程简介">课程简介</h2>
+<ul>
+<li>所属大学：上海交通大学</li>
+<li>先修要求：计算机系统基础、数据结构与算法、编程基础</li>
+<li>编程语言：C++</li>
+<li>课程难度：🌟🌟🌟🌟</li>
+<li>预计学时：150 小时</li>
+</ul>
+<p>上海交通大学的编译原理课程旨在实现一个 Tiger 语言的编译器。在这门课上你可以学习到词法分析、文法分析、语义分析、逃逸分析、活动记录（栈帧）、LLVM IR、活跃分析、寄存器分配、垃圾收集、面向对象、函数式程序等众多话题。和北大的编译原理课程相似，该课程给予了你极大的自由度，测试程序只会对你输出的汇编代码的正确性进行测试，而不会对你编译器的具体设计做任何限制。你需要从一个个空文件中一步步构建出属于你自己的编译器。</p>
+<p>在这门课上你将学到 <code>Flex</code>、<code>Bison</code>、<code>LLVM</code> 等框架的使用方法，并在练习过程中加强自己的调试能力。</p>
+<p>理论部分由上海交通大学 IPADS 实验室的老师讲述。</p>
+<section class="guide-resource-update" aria-labelledby="resource-update">
+<h2 id="resource-update">资源更新</h2>
+<div class="guide-review-entry" data-reviewed-on="2026-11-30">
+<p class="guide-review-date">本站核查于 <time datetime="2026-11-30">2026 年 11 月 30 日</time></p>
+<ul>
+<li><a href="https://ipads.sjtu.edu.cn/courses/compilers/General_Information.html">上海交大 SE3355 2026 年课程说明</a><p>IPADS 课程组发布的本期说明，可继续进入教学日历与编译器项目。</p></li>
+</ul>
+</div>
+</section><!-- end course resource review -->
+<h2 id="课程资源">课程资源</h2>
+<ul>
+<li>课程网站：<a href="https://ipads.se.sjtu.edu.cn/courses/compilers">https://ipads.se.sjtu.edu.cn/courses/compilers</a></li>
+<li>课件：<a href="https://ipads.se.sjtu.edu.cn/courses/compilers/Schedule.html">https://ipads.se.sjtu.edu.cn/courses/compilers/Schedule.html</a></li>
+<li>框架代码：暂不开源，旧版本可以见 <a href="https://gitee.com/east-china-normal-university_ttb_cs/tiger-compiler-25sp">https://gitee.com/east-china-normal-university_ttb_cs/tiger-compiler-25sp</a>，新版本可以邮件联系当届助教。</li>
+<li>课程教材：虎书（Modern Compiler Implementation in C）<a href="https://ipads.se.sjtu.edu.cn/courses/compilers/textbook/TigerBook-Chinese.pdf">https://ipads.se.sjtu.edu.cn/courses/compilers/textbook/TigerBook-Chinese.pdf</a></li>
+<li>2 次 Quiz + 5 个必做 Lab + 2 个选做 Lab<ul>
+<li>Lab 1: Straight-line Program Interpreter</li>
+<li>Lab 2: Lexer</li>
+<li>Lab 3: Parser</li>
+<li>Lab 4: Type Checking</li>
+<li>Lab 5<ul>
+<li>Part 1: Escape Analysis</li>
+<li>Part 2: Translate to LLVM</li>
+</ul>
+</li>
+<li>(Optional) Lab 6: Code Generation</li>
+<li>(Optional) Lab 7: Register Allocation</li>
+</ul>
+</li>
+</ul>
+    </article>
+    <aside class="guide-outline" aria-label="本页目录"><h2>本页目录</h2><ul><li><a href="#%E8%AF%BE%E7%A8%8B%E7%AE%80%E4%BB%8B">课程简介</a></li><li><a href="#resource-update">资源更新</a></li><li><a href="#%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%BA%90">课程资源</a></li><li><a href="../csdiy.html#compilers">返回编译原理目录</a></li></ul></aside>
+  </div>
+  <p class="guide-source"><a href="https://csdiy.wiki/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/SJTU-Compilers/">在 CSDIY 阅读原文</a> · <a href="https://github.com/PKUFlyingPig/cs-self-learning">原项目与贡献者</a> · <a href="./LICENSE.txt">MIT 许可</a></p>
+  <div class="guide-neighbors" aria-label="同主题课程"><a href="ustc-compilers.html">上一门 · 中国科学技术大学 · 编译原理与技术</a></div>
+</main>
+  <footer>郝子鸣 · 个人学习记录<span lang="en">STUDY ARCHIVE</span></footer>
+</div>
+</body>
+</html>

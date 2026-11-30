@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stanford CS110L · Rust 与系统编程安全 · CS 自学指南 · 郝子鸣的学习档案</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../csdiy.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">/</span>郝子鸣的学习档案</a>
+    <nav aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../courses.html">课程</a>
+        <a href="../csdiy.html" aria-current="location">CS 自学指南</a>
+        <a href="../entertainment.html">书影音</a>
+        <a href="../about.html">关于</a>
+    </nav>
+  </header>
+<main id="main" class="guide-detail">
+  <p class="guide-back"><a href="../csdiy.html#programming">← 编程入门</a></p>
+  <div class="guide-heading">
+    <span class="eyebrow">CS DIY / 编程入门 / Rust 语言</span>
+    <h1>Stanford CS110L · Rust 与系统编程安全</h1><p>Stanford CS110L: Safety in Systems Programming</p>
+    <p class="guide-byline">据 PKUFlyingPig 与社区贡献者的《CS 自学指南》整理。文中的学习体会来自原指南作者。</p>
+    <a class="guide-review-jump" href="#resource-update">查看资源更新</a>
+  </div>
+  <div class="guide-columns">
+    <article class="guide-prose" aria-label="Stanford CS110L · Rust 与系统编程安全">
+<h2 id="课程简介">课程简介</h2>
+<ul>
+<li>所属大学：Stanford</li>
+<li>先修要求：最好有一定的编程背景并对计算机系统有初步的认识。</li>
+<li>编程语言：Rust</li>
+<li>课程难度：🌟🌟🌟</li>
+<li>预计学时：30 小时</li>
+</ul>
+<p>在这门课中你将会学习 Rust 这门神奇的语言。</p>
+<p>如果你学过 C 并接触过一些系统编程的话，应该对 C 的内存泄漏以及指针的危险有所耳闻，但 C 的底层特性以及高效仍然让它在系统级编程中无法被例如 Java 等自带垃圾收集机制的高级语言所替代。而 Rust 的目标则是希望在 C 的高效基础上，弥补其安全不足的缺点。因此 Rust 在设计之初，就有带有很多系统编程的观点。学习 Rust，也能让你之后能用 C 语言编写出更安全更优雅的系统级代码（例如操作系统等）。</p>
+<p>这门课的后半部分关注在并发（concurrency）这一主题上，你将会系统地掌握多进程、多线程、基于事件驱动的并发等若干并发技术，并在第二个 Project 中比较它们各自的优劣。Rust 中 “futures” 的概念非常有趣和优雅，这些基础知识对你后续对计算机系统相关课程的学习很有帮助。另外，清华大学的操统实验 rCore 就是基于 Rust 编写的，具体参见<a href="https://rcore-os.github.io/rCore-Tutorial-Book-v3/index.html">文档</a>。</p>
+<section class="guide-resource-update" aria-labelledby="resource-update">
+<h2 id="resource-update">资源更新</h2>
+<div class="guide-review-entry" data-reviewed-on="2026-11-30">
+<p class="guide-review-date">本站核查于 <time datetime="2026-11-30">2026 年 11 月 30 日</time></p>
+<ul>
+<li><a href="https://web.stanford.edu/class/cs110l/">2022 年冬季 CS110L</a><p>Stanford 公开了 Rust 系统编程的课表与讲义，涵盖多进程、多线程和可扩展性。</p></li>
+</ul>
+</div>
+</section><!-- end course resource review -->
+<h2 id="课程资源">课程资源</h2>
+<ul>
+<li>课程网站：<a href="https://reberhardt.com/cs110l/spring-2020/">https://reberhardt.com/cs110l/spring-2020/</a></li>
+<li>课程视频：<a href="https://youtu.be/j7AQrtLevUE">https://youtu.be/j7AQrtLevUE</a></li>
+<li>课程教材：无</li>
+<li>课程作业：共 6 个 Lab 和 2 个 Project，作业文档和代码框架详见课程网站。其中两个 Project 非常有趣，分别是：
+  1. 用 Rust 实现一个类似于 GDB 的 debugger
+  2. 用 Rust 实现一个负载均衡器</li>
+</ul>
+<p>还可以阅读 <a href="https://stanford-cs242.github.io/f19/">Stanford CS242 的 Rust 讲义</a>，或查看<a href="https://reberhardt.com/cs110l/spring-2021/">后续学期的课程材料</a>。</p>
+<h2 id="资源汇总">资源汇总</h2>
+<p>@PKUFlyingPig 在学习这门课中用到的所有资源和作业实现都汇总在 <a href="https://github.com/PKUFlyingPig/CS110L">PKUFlyingPig/CS110L - GitHub</a> 中。</p>
+<p>在2022年 CS110L 没有开源作业源码的背景下，Rust 快速演进导致2020版本课程项目中所使用的库过于老旧。对此，<a href="https://github.com/fung-hwang">@fung-hwang</a> 尝试进行了适配（时间为2022.11)。其适配过程和作业实现都汇总在 <a href="https://github.com/fung-hwang/CS110L-2020spr">fung-hwang/CS110L-2020spr - GitHub</a> 中。也许当你开始本课程时 Rust 和这些库又发生了变化，但你仍可以参考并从中获得启发。</p>
+    </article>
+    <aside class="guide-outline" aria-label="本页目录"><h2>本页目录</h2><ul><li><a href="#%E8%AF%BE%E7%A8%8B%E7%AE%80%E4%BB%8B">课程简介</a></li><li><a href="#resource-update">资源更新</a></li><li><a href="#%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%BA%90">课程资源</a></li><li><a href="#%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB">资源汇总</a></li><li><a href="../csdiy.html#programming">返回编程入门目录</a></li></ul></aside>
+  </div>
+  <p class="guide-source"><a href="https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Rust/CS110L/">在 CSDIY 阅读原文</a> · <a href="https://github.com/PKUFlyingPig/cs-self-learning">原项目与贡献者</a> · <a href="./LICENSE.txt">MIT 许可</a></p>
+  <div class="guide-neighbors" aria-label="同主题课程"><a href="mit-6-092.html">上一门 · MIT 6.092 · Java 编程入门</a><a href="cs220.html">下一门 · KAIST CS220 · 编程原理</a></div>
+</main>
+  <footer>郝子鸣 · 个人学习记录<span lang="en">STUDY ARCHIVE</span></footer>
+</div>
+</body>
+</html>
