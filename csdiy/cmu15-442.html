@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CMU 15-442 / 642 · 机器学习系统 · CS 自学指南 · 郝子鸣的学习档案</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../csdiy.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">/</span>郝子鸣的学习档案</a>
+    <nav aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../courses.html">课程</a>
+        <a href="../csdiy.html" aria-current="location">CS 自学指南</a>
+        <a href="../entertainment.html">书影音</a>
+        <a href="../about.html">关于</a>
+    </nav>
+  </header>
+<main id="main" class="guide-detail">
+  <p class="guide-back"><a href="../csdiy.html#ml-systems">← 机器学习系统</a></p>
+  <div class="guide-heading">
+    <span class="eyebrow">CS DIY / 机器学习系统</span>
+    <h1>CMU 15-442 / 642 · 机器学习系统</h1><p>CMU 15-442/642: Machine Learning Systems</p>
+    <p class="guide-byline">据 PKUFlyingPig 与社区贡献者的《CS 自学指南》整理。文中的学习体会来自原指南作者。</p>
+    <a class="guide-review-jump" href="#resource-update">查看资源更新</a>
+  </div>
+  <div class="guide-columns">
+    <article class="guide-prose" aria-label="CMU 15-442 / 642 · 机器学习系统">
+<h2 id="课程简介">课程简介</h2>
+<ul>
+<li>所属大学：CMU</li>
+<li>先修要求：系统入门(eg.15-213)、深度学习入门、基本的数学知识</li>
+<li>编程语言：Python, C++, CUDA(PTX), TIRx</li>
+<li>课程难度：🌟🌟🌟🌟</li>
+<li>预计学时：100小时+</li>
+</ul>
+<p>随着大语言模型（LLM）的爆发，如何高效训练和部署这些庞然大物成为了当今 AI 领域最核心的挑战之一。如果你不满足于仅仅做一个调用 PyTorch API 的“炼丹侠”，而是十分好奇并且想探究 vLLM、SGLang 等顶尖推理框架的背后的底层原理，并且想亲自编写榨干现代 GPU 算力的底层算子，那么这门由 Tianqi Chen 和 Zhihao Jia 教授讲授的课程将是一个不错的入门途径。</p>
+<p>课程内容采用“模型、数据、系统、硬件”全栈协同的视角，构建了从底层物理硬件到上层分布式框架的完整知识地图。首先从自动微分等深度学习框架基石讲起，随后切入现代 GPU（如最新的Blackwell B200 架构）的底层硬件加速及编程。在打通单卡极致性能后，课程内容延伸至大模型的分布式训练，详细讲解 ZeRO 冗余优化器及张量与流水线等并行机制。最后，课程将目光聚焦于当下的 LLM 推理，深入剖析连续批处理、PagedAttention、投机解码等核心优化策略，并前瞻性地探讨了现代机器学习编译抽象以及巨型算子（Mega-Kernel）等内容。</p>
+<p>这门课最大的特色在于其具有挑战性且与工业界前沿接轨的编程作业。一共有三个作业：1. 第一个作业是实现一个扩展图的自动微分框架。2. 在分布式训练作业中，你需要使用 MPI 和 NumPy 实现 ZeRO Stage 3 的参数分片与张量模型并行的通信逻辑。3. 而在最硬核的 GPU 算子作业中，你将使用 TIRx DSL，针对最新的 NVIDIA Blackwell (B200) 架构，从零开始一步步手写并优化 FP16 矩阵乘法。你不仅需要处理 128B Swizzle 的内存错位排列来消除 Bank 冲突，还要手动下发 TMA（张量内存加速器）异步搬运指令，并设计 Warp Specialization 软流水线机制和 2-CTA 集群调度，最终将算力从最初的 0.02 TFLOP/s 飙升至媲美官方 cuBLAS 的 1300+ TFLOP/s。</p>
+<section class="guide-resource-update" aria-labelledby="resource-update">
+<h2 id="resource-update">资源更新</h2>
+<div class="guide-review-entry" data-reviewed-on="2026-11-30">
+<p class="guide-review-date">本站核查于 <time datetime="2026-11-30">2026 年 11 月 30 日</time></p>
+<ul>
+<li><a href="https://mlsyscourse.org/schedule">CMU 15-442/642 2026 年春季课表</a><p>查看机器学习系统的逐讲幻灯片、阅读以及作业进度。</p></li>
+</ul>
+</div>
+</section><!-- end course resource review -->
+<h2 id="课程资源">课程资源</h2>
+<ul>
+<li>课程网站：<a href="https://mlsyscourse.org/">https://mlsyscourse.org/</a></li>
+<li>课程视频：无</li>
+<li>课程作业：
+  1. <a href="https://github.com/mlsyscourse/assignment1">https://github.com/mlsyscourse/assignment1</a>
+  2. <a href="https://github.com/mlsyscourse/assignment-distributed-training">https://github.com/mlsyscourse/assignment-distributed-training</a>
+  3. <a href="https://github.com/mlsyscourse/assignment-tirx-gemm">https://github.com/mlsyscourse/assignment-tirx-gemm</a></li>
+</ul>
+<h2 id="资源汇总">资源汇总</h2>
+<p>@RisingUppercut 在学习这门课中用到的所有资源和作业实现都汇总在 <a href="https://github.com/RisingUppercut/CMU_15442_2026Spring">RisingUppercut/CMU_15442_2026Spring</a> 中。</p>
+    </article>
+    <aside class="guide-outline" aria-label="本页目录"><h2>本页目录</h2><ul><li><a href="#%E8%AF%BE%E7%A8%8B%E7%AE%80%E4%BB%8B">课程简介</a></li><li><a href="#resource-update">资源更新</a></li><li><a href="#%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%BA%90">课程资源</a></li><li><a href="#%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB">资源汇总</a></li><li><a href="../csdiy.html#ml-systems">返回机器学习系统目录</a></li></ul></aside>
+  </div>
+  <p class="guide-source"><a href="https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CMU15-442/">在 CSDIY 阅读原文</a> · <a href="https://github.com/PKUFlyingPig/cs-self-learning">原项目与贡献者</a> · <a href="./LICENSE.txt">MIT 许可</a></p>
+  <div class="guide-neighbors" aria-label="同主题课程"><a href="aics.html">下一门 · 智能计算系统</a></div>
+</main>
+  <footer>郝子鸣 · 个人学习记录<span lang="en">STUDY ARCHIVE</span></footer>
+</div>
+</body>
+</html>

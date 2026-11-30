@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KAIST CS420 · 编译器设计 · CS 自学指南 · 郝子鸣的学习档案</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../csdiy.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">/</span>郝子鸣的学习档案</a>
+    <nav aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../courses.html">课程</a>
+        <a href="../csdiy.html" aria-current="location">CS 自学指南</a>
+        <a href="../entertainment.html">书影音</a>
+        <a href="../about.html">关于</a>
+    </nav>
+  </header>
+<main id="main" class="guide-detail">
+  <p class="guide-back"><a href="../csdiy.html#compilers">← 编译原理</a></p>
+  <div class="guide-heading">
+    <span class="eyebrow">CS DIY / 编译原理</span>
+    <h1>KAIST CS420 · 编译器设计</h1><p>KAIST CS420: Compiler Design</p>
+    <p class="guide-byline">据 PKUFlyingPig 与社区贡献者的《CS 自学指南》整理。文中的学习体会来自原指南作者。</p>
+    <a class="guide-review-jump" href="#resource-update">查看资源更新</a>
+  </div>
+  <div class="guide-columns">
+    <article class="guide-prose" aria-label="KAIST CS420 · 编译器设计">
+<h2 id="课程简介">课程简介</h2>
+<ul>
+<li>所属大学：KAIST</li>
+<li>先修要求：数据结构、计算机系统基础、Rust 编程基础</li>
+<li>编程语言：Rust</li>
+<li>课程难度：🌟🌟🌟🌟</li>
+<li>预计学时：80小时</li>
+</ul>
+<p>这门课程提供了一个 Rust 语言编写的编译器 KECC(KAIST Educational C Compiler) 框架代码，在此基础上构建编译器的一些核心部分，包括语法树打印、SSA中间代码生成、中间代码优化（包括 CFG 简化，GVN 等）以及目标代码生成。与其他编译器课程相比，本课程主要有以下特点：</p>
+<ul>
+<li>该课程面向真实的 C 语言而非自定义的玩具语言，并且会使用 C 语言 Fuzzing 工具 (Csmith) 进行测试。</li>
+<li>该课程注重实用性，对编译器前端理论涉及很少，第一个实验也是直接从抽象语法树的遍历开始，并不要求你手动完成前端。课程重点关注于 IR 的设计、生成和优化，以及 RISC-V 汇编代码生成。本课程对于理解和学习 LLVM 也很有帮助。</li>
+<li>课程配套视频有详细的代码讲解，对初学者友好。</li>
+</ul>
+<section class="guide-resource-update" aria-labelledby="resource-update">
+<h2 id="resource-update">资源更新</h2>
+<div class="guide-review-entry" data-reviewed-on="2026-11-30">
+<p class="guide-review-date">本站核查于 <time datetime="2026-11-30">2026 年 11 月 30 日</time></p>
+<ul>
+<li><a href="https://github.com/kaist-cp/kecc-public">KAIST 课程组的 KECC 教学编译器</a><p>CS420 指定的实验仓库提供编译器代码框架和运行说明。</p></li>
+</ul>
+</div>
+</section><!-- end course resource review -->
+<h2 id="课程资源">课程资源</h2>
+<ul>
+<li>课程网站：<a href="https://github.com/kaist-cp/cs420">https://github.com/kaist-cp/cs420</a></li>
+<li>课程视频：<a href="https://www.youtube.com/playlist?list=PL5aMzERQ_OZ8RWqn-XiZLXm1IJuaQbXp0">https://www.youtube.com/playlist?list=PL5aMzERQ_OZ8RWqn-XiZLXm1IJuaQbXp0</a></li>
+<li>课程教材：<a href="https://github.com/kaist-cp/cs420?tab=readme-ov-file#textbook">https://github.com/kaist-cp/cs420?tab=readme-ov-file#textbook</a></li>
+<li>课程作业：<a href="https://github.com/kaist-cp/cs420?tab=readme-ov-file#homework-60">https://github.com/kaist-cp/cs420?tab=readme-ov-file#homework-60</a></li>
+</ul>
+    </article>
+    <aside class="guide-outline" aria-label="本页目录"><h2>本页目录</h2><ul><li><a href="#%E8%AF%BE%E7%A8%8B%E7%AE%80%E4%BB%8B">课程简介</a></li><li><a href="#resource-update">资源更新</a></li><li><a href="#%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%BA%90">课程资源</a></li><li><a href="../csdiy.html#compilers">返回编译原理目录</a></li></ul></aside>
+  </div>
+  <p class="guide-source"><a href="https://csdiy.wiki/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/CS420/">在 CSDIY 阅读原文</a> · <a href="https://github.com/PKUFlyingPig/cs-self-learning">原项目与贡献者</a> · <a href="./LICENSE.txt">MIT 许可</a></p>
+  <div class="guide-neighbors" aria-label="同主题课程"><a href="nju-compilers.html">上一门 · 南京大学 · 编译原理</a><a href="ustc-compilers.html">下一门 · 中国科学技术大学 · 编译原理与技术</a></div>
+</main>
+  <footer>郝子鸣 · 个人学习记录<span lang="en">STUDY ARCHIVE</span></footer>
+</div>
+</body>
+</html>

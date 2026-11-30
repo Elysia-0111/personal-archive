@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CMU 11-868 · 大语言模型系统 · CS 自学指南 · 郝子鸣的学习档案</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../csdiy.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">/</span>郝子鸣的学习档案</a>
+    <nav aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../courses.html">课程</a>
+        <a href="../csdiy.html" aria-current="location">CS 自学指南</a>
+        <a href="../entertainment.html">书影音</a>
+        <a href="../about.html">关于</a>
+    </nav>
+  </header>
+<main id="main" class="guide-detail">
+  <p class="guide-back"><a href="../csdiy.html#generative-models">← 深度生成模型</a></p>
+  <div class="guide-heading">
+    <span class="eyebrow">CS DIY / 深度生成模型 / 大语言模型</span>
+    <h1>CMU 11-868 · 大语言模型系统</h1><p>CMU 11-868: Large Language Model System</p>
+    <p class="guide-byline">据 PKUFlyingPig 与社区贡献者的《CS 自学指南》整理。文中的学习体会来自原指南作者。</p>
+    <a class="guide-review-jump" href="#resource-update">查看资源更新</a>
+  </div>
+  <div class="guide-columns">
+    <article class="guide-prose" aria-label="CMU 11-868 · 大语言模型系统">
+<h2 id="课程简介">课程简介</h2>
+<ul>
+<li>所属大学：Carnegie Mellon University</li>
+<li>先修要求：强烈建议已修读 Deep Learning (11785) 或 Advanced NLP (11-611 或 11-711)</li>
+<li>编程语言：Python</li>
+<li>课程难度：🌟🌟🌟🌟  </li>
+<li>预计学时：120 学时  </li>
+</ul>
+<p>该课程面向研究生开设，聚焦“从算法到工程”的大语言模型系统构建全过程。课程内容包括但不限于：</p>
+<ol>
+<li><strong>GPU 编程与自动微分</strong>：掌握 CUDA kernel 调用、并行编程基础，以及深度学习框架设计原理。  </li>
+<li><strong>模型训练与分布式系统</strong>：学习高效的训练算法、通信优化（ZeRO、FlashAttention）、分布式训练框架（DDP、GPipe、Megatron-LM）。  </li>
+<li><strong>模型压缩与加速</strong>：量化（GPTQ）、稀疏化（MoE）、编译技术（JAX、Triton）、以及推理时的服务化设计（vLLM、CacheGen）。  </li>
+<li><strong>前沿技术与系统实践</strong>：涵盖检索增强生成（RAG）、多模态 LLM、RLHF 系统，以及端到端的在线维护和监控。  </li>
+</ol>
+<p>与同类课程相比，本课程的优势在于<strong>紧密结合最新论文与开源实现</strong>（通过 miniTorch 框架动手扩展 CUDA 支持）；<strong>项目驱动</strong>的作业体系（五次编程作业 + 期末大项目）；以及<strong>工业嘉宾讲座</strong>，能让学生近距离了解真实世界中 LLM 工程实践的挑战与解决方案。</p>
+<p><strong>自学建议</strong>：</p>
+<ul>
+<li>提前配置好支持 CUDA 的开发环境（NVIDIA GPU + CUDA Toolkit + PyTorch）。  </li>
+<li>复习并行计算和深度学习基础（自动微分、张量运算）。  </li>
+<li>阅读每次课前指定的论文与幻灯片，跟着作业把 miniTorch 框架从纯 Python 拓展到真实 CUDA 内核。  </li>
+</ul>
+<p>该课程要求你对深度学习有一定的预备知识，不适合纯小白入手，可见 <a href="https://llmsystem.github.io/llmsystem2024spring/docs/FAQ">FAQ</a> 的先修要求。
+实验总体来说是有难度的，主要内容如下：</p>
+<ol>
+<li>Assignment1: 自动微分框架 + CUDA 手写算子 + 基础神经网络构建</li>
+<li>Assignmant2: GPT2 模型构建</li>
+<li>Assignment3: 通过手写 CUDA 的 Softmax 和 LayerNorm 算子优化模型训练速度</li>
+<li>Assignment4: 分布式模型训练，自学的话可能不太好配置环境</li>
+</ol>
+<section class="guide-resource-update" aria-labelledby="resource-update">
+<h2 id="resource-update">资源更新</h2>
+<div class="guide-review-entry" data-reviewed-on="2026-11-30">
+<p class="guide-review-date">本站核查于 <time datetime="2026-11-30">2026 年 11 月 30 日</time></p>
+<ul>
+<li><a href="https://llmsystem.github.io/llmsystem2026spring/">CMU 11-868 2026 年春季课程页</a><p>新学期站点保留了大语言模型系统课的日程、课程要求与资料入口。</p></li>
+</ul>
+</div>
+</section><!-- end course resource review -->
+<h2 id="课程资源">课程资源</h2>
+<ul>
+<li>课程网站：<a href="https://llmsystem.github.io/llmsystem2025spring/">https://llmsystem.github.io/llmsystem2025spring/</a> </li>
+<li>课程大纲：<a href="https://llmsystem.github.io/llmsystem2025spring/docs/Syllabus/">https://llmsystem.github.io/llmsystem2025spring/docs/Syllabus/</a> </li>
+<li>课程作业：<a href="https://llmsystem.github.io/llmsystem2025springhw/">https://llmsystem.github.io/llmsystem2025springhw/</a> </li>
+<li>课程教材：精选论文 + 《Programming Massively Parallel Processors, 4th Ed》 部分章节</li>
+</ul>
+    </article>
+    <aside class="guide-outline" aria-label="本页目录"><h2>本页目录</h2><ul><li><a href="#%E8%AF%BE%E7%A8%8B%E7%AE%80%E4%BB%8B">课程简介</a></li><li><a href="#resource-update">资源更新</a></li><li><a href="#%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%BA%90">课程资源</a></li><li><a href="../csdiy.html#generative-models">返回深度生成模型目录</a></li></ul></aside>
+  </div>
+  <p class="guide-source"><a href="https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/CMU11-868/">在 CSDIY 阅读原文</a> · <a href="https://github.com/PKUFlyingPig/cs-self-learning">原项目与贡献者</a> · <a href="./LICENSE.txt">MIT 许可</a></p>
+  <div class="guide-neighbors" aria-label="同主题课程"><a href="mit6-s184.html">上一门 · MIT 6.S184 · 随机微分方程与生成式 AI</a><a href="cmu11-667.html">下一门 · CMU 11-667 · 大语言模型方法与应用</a></div>
+</main>
+  <footer>郝子鸣 · 个人学习记录<span lang="en">STUDY ARCHIVE</span></footer>
+</div>
+</body>
+</html>
