@@ -1,0 +1,1220 @@
+{
+  "reviewedOn": "2026-11-30",
+  "revisionUrl": "https://github.com/PKUFlyingPig/cs-self-learning/tree/2c591834a1e4101e2e7579dc7f49bdeb4a6153a2",
+  "topics": [
+    {
+      "id": "math-foundations",
+      "title": "数学基础",
+      "entries": [
+        {
+          "slug": "mit-calculus",
+          "title": "MIT 18.01 / 18.02 · 单变量与多变量微积分",
+          "trail": "数学基础",
+          "terms": "MIT 18.01 / 18.02 · 单变量与多变量微积分 MIT18.01/18.02: Calculus MITmaths 数学基础",
+          "subtitle": "MIT18.01/18.02: Calculus",
+          "source": "https://csdiy.wiki/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MITmaths/"
+        },
+        {
+          "slug": "mit-18-06",
+          "title": "MIT 18.06 · 线性代数",
+          "trail": "数学基础",
+          "terms": "MIT 18.06 · 线性代数 MIT18.06: Linear Algebra MITLA 数学基础",
+          "subtitle": "MIT18.06: Linear Algebra",
+          "source": "https://csdiy.wiki/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MITLA/"
+        },
+        {
+          "slug": "information",
+          "title": "MIT 6.050J · 信息论与熵",
+          "trail": "数学基础",
+          "terms": "MIT 6.050J · 信息论与熵 MIT6.050J: Information theory and Entropy information 数学基础",
+          "subtitle": "MIT6.050J: Information theory and Entropy",
+          "source": "https://csdiy.wiki/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/information/"
+        }
+      ]
+    },
+    {
+      "id": "advanced-math",
+      "title": "数学进阶",
+      "entries": [
+        {
+          "slug": "cs70",
+          "title": "Berkeley CS70 · 离散数学与概率论",
+          "trail": "数学进阶",
+          "terms": "Berkeley CS70 · 离散数学与概率论 UCB CS70: discrete Math and probability theory CS70 数学进阶",
+          "subtitle": "UCB CS70: discrete Math and probability theory",
+          "source": "https://csdiy.wiki/%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/CS70/"
+        },
+        {
+          "slug": "cs126",
+          "title": "Berkeley EECS 126 · 概率与随机过程",
+          "trail": "数学进阶",
+          "terms": "Berkeley EECS 126 · 概率与随机过程 UCB CS126: probability theory CS126 数学进阶",
+          "subtitle": "UCB CS126: probability theory",
+          "source": "https://csdiy.wiki/%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/CS126/"
+        },
+        {
+          "slug": "6-042j",
+          "title": "MIT 6.042J · 计算机科学数学",
+          "trail": "数学进阶",
+          "terms": "MIT 6.042J · 计算机科学数学 MIT 6.042J: Mathematics for Computer Science 6.042J 数学进阶",
+          "subtitle": "MIT 6.042J: Mathematics for Computer Science",
+          "source": "https://csdiy.wiki/%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/6.042J/"
+        },
+        {
+          "slug": "numerical",
+          "title": "MIT 18.330 · 数值分析导论",
+          "trail": "数学进阶",
+          "terms": "MIT 18.330 · 数值分析导论 MIT18.330: Introduction to numerical analysis numerical 数学进阶",
+          "subtitle": "MIT18.330: Introduction to numerical analysis",
+          "source": "https://csdiy.wiki/%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/numerical/"
+        },
+        {
+          "slug": "convex",
+          "title": "Stanford EE364A · 凸优化",
+          "trail": "数学进阶",
+          "terms": "Stanford EE364A · 凸优化 Standford EE364A: Convex Optimization convex 数学进阶",
+          "subtitle": "Standford EE364A: Convex Optimization",
+          "source": "https://csdiy.wiki/%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/convex/"
+        },
+        {
+          "slug": "information-theory-prnn",
+          "title": "信息论、模式识别与神经网络",
+          "trail": "数学进阶",
+          "terms": "信息论、模式识别与神经网络 The Information Theory, Pattern Recognition, and Neural Networks The_Information_Theory_Pattern_Recognition_and_Neural_Networks 数学进阶",
+          "subtitle": "The Information Theory, Pattern Recognition, and Neural Networks",
+          "source": "https://csdiy.wiki/%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/The_Information_Theory_Pattern_Recognition_and_Neural_Networks/"
+        }
+      ]
+    },
+    {
+      "id": "programming",
+      "title": "编程入门",
+      "entries": [
+        {
+          "slug": "mit-missing-semester",
+          "title": "MIT · 计算机教育中缺失的一课",
+          "trail": "编程入门",
+          "terms": "MIT · 计算机教育中缺失的一课 MIT-Missing-Semester MIT-Missing-Semester 编程入门",
+          "subtitle": "MIT-Missing-Semester",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/MIT-Missing-Semester/"
+        },
+        {
+          "slug": "decal",
+          "title": "Berkeley Sysadmin DeCal · 系统管理",
+          "trail": "编程入门",
+          "terms": "Berkeley Sysadmin DeCal · 系统管理 Sysadmin DeCal DeCal 编程入门",
+          "subtitle": "Sysadmin DeCal",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/DeCal/"
+        },
+        {
+          "slug": "cs61a",
+          "title": "Berkeley CS61A · 计算机程序的构造与解释",
+          "trail": "编程入门 / Python 语言",
+          "terms": "Berkeley CS61A · 计算机程序的构造与解释 UCB CS61A: Structure and Interpretation of Computer Programs CS61A 编程入门 Python 语言",
+          "subtitle": "UCB CS61A: Structure and Interpretation of Computer Programs",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Python/CS61A/"
+        },
+        {
+          "slug": "cs50p",
+          "title": "Harvard CS50P · Python 编程入门",
+          "trail": "编程入门 / Python 语言",
+          "terms": "Harvard CS50P · Python 编程入门 CS50P: CS50's Introduction to Programming with Python CS50P 编程入门 Python 语言",
+          "subtitle": "CS50P: CS50's Introduction to Programming with Python",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Python/CS50P/"
+        },
+        {
+          "slug": "mit6-100l",
+          "title": "MIT 6.100L · 用 Python 学计算机科学与编程",
+          "trail": "编程入门 / Python 语言",
+          "terms": "MIT 6.100L · 用 Python 学计算机科学与编程 MIT6.100L: Introduction to CS and Programming using Python MIT6.100L 编程入门 Python 语言",
+          "subtitle": "MIT6.100L: Introduction to CS and Programming using Python",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Python/MIT6.100L/"
+        },
+        {
+          "slug": "cs50x",
+          "title": "Harvard CS50x · 计算机科学导论",
+          "trail": "编程入门 / C 语言",
+          "terms": "Harvard CS50x · 计算机科学导论 Harvard CS50: This is CS50x CS50 编程入门 C 语言",
+          "subtitle": "Harvard CS50: This is CS50x",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/C/CS50/"
+        },
+        {
+          "slug": "duke-coursera-intro-c",
+          "title": "Duke · C 语言程序设计入门",
+          "trail": "编程入门 / C 语言",
+          "terms": "Duke · C 语言程序设计入门 Duke University: Introductory C Programming Specialization Duke-Coursera-Intro-C 编程入门 C 语言",
+          "subtitle": "Duke University: Introductory C Programming Specialization",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/C/Duke-Coursera-Intro-C/"
+        },
+        {
+          "slug": "aut1400",
+          "title": "AUT AP1400-2 · 高级程序设计",
+          "trail": "编程入门 / C++ 语言",
+          "terms": "AUT AP1400-2 · 高级程序设计 AmirKabir University of Technology AP1400-2: Advanced Programming AUT1400 编程入门 C++ 语言",
+          "subtitle": "AmirKabir University of Technology AP1400-2: Advanced Programming",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/cpp/AUT1400/"
+        },
+        {
+          "slug": "cs106l",
+          "title": "Stanford CS106L · 标准 C++ 编程",
+          "trail": "编程入门 / C++ 语言",
+          "terms": "Stanford CS106L · 标准 C++ 编程 Stanford CS106L: Standard C++ Programming CS106L 编程入门 C++ 语言",
+          "subtitle": "Stanford CS106L: Standard C++ Programming",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/cpp/CS106L/"
+        },
+        {
+          "slug": "cs106b-cs106x",
+          "title": "Stanford CS106B / CS106X · C++ 编程抽象",
+          "trail": "编程入门 / C++ 语言",
+          "terms": "Stanford CS106B / CS106X · C++ 编程抽象 Stanford CS106B/X CS106B_CS106X 编程入门 C++ 语言",
+          "subtitle": "Stanford CS106B/X",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/cpp/CS106B_CS106X/"
+        },
+        {
+          "slug": "mit-6-092",
+          "title": "MIT 6.092 · Java 编程入门",
+          "trail": "编程入门 / Java 语言",
+          "terms": "MIT 6.092 · Java 编程入门 MIT 6.092: Introduction To Programming In Java MIT 6.092 编程入门 Java 语言",
+          "subtitle": "MIT 6.092: Introduction To Programming In Java",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Java/MIT%206.092/"
+        },
+        {
+          "slug": "cs110l",
+          "title": "Stanford CS110L · Rust 与系统编程安全",
+          "trail": "编程入门 / Rust 语言",
+          "terms": "Stanford CS110L · Rust 与系统编程安全 Stanford CS110L: Safety in Systems Programming CS110L 编程入门 Rust 语言",
+          "subtitle": "Stanford CS110L: Safety in Systems Programming",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Rust/CS110L/"
+        },
+        {
+          "slug": "cs220",
+          "title": "KAIST CS220 · 编程原理",
+          "trail": "编程入门 / Rust 语言",
+          "terms": "KAIST CS220 · 编程原理 KAIST CS220: Programming Principles cs220 编程入门 Rust 语言",
+          "subtitle": "KAIST CS220: Programming Principles",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Rust/cs220/"
+        },
+        {
+          "slug": "cs431",
+          "title": "KAIST CS431 · 并发编程",
+          "trail": "编程入门 / Rust 语言",
+          "terms": "KAIST CS431 · 并发编程 KAIST CS431: Concurrent Programming cs431 编程入门 Rust 语言",
+          "subtitle": "KAIST CS431: Concurrent Programming",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Rust/cs431/"
+        },
+        {
+          "slug": "cs3110",
+          "title": "Cornell CS3110 · OCaml 函数式编程",
+          "trail": "编程入门 / 函数式语言",
+          "terms": "Cornell CS3110 · OCaml 函数式编程 Cornell CS3110: OCaml Programming Correct + Efficient + Beautiful CS3110 编程入门 函数式语言",
+          "subtitle": "Cornell CS3110: OCaml Programming Correct + Efficient + Beautiful",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Functional/CS3110/"
+        },
+        {
+          "slug": "haskell-mooc",
+          "title": "Haskell MOOC · 函数式编程入门",
+          "trail": "编程入门 / 函数式语言",
+          "terms": "Haskell MOOC · 函数式编程入门 Haskell MOOC Haskell-MOOC 编程入门 函数式语言",
+          "subtitle": "Haskell MOOC",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Functional/Haskell-MOOC/"
+        }
+      ]
+    },
+    {
+      "id": "electronics",
+      "title": "电子基础",
+      "entries": [
+        {
+          "slug": "ee16",
+          "title": "Berkeley EE16A / EE16B · 信息设备与系统设计",
+          "trail": "电子基础",
+          "terms": "Berkeley EE16A / EE16B · 信息设备与系统设计 EE16A&B: Designing Information Devices and Systems I&II EE16 电子基础",
+          "subtitle": "EE16A&B: Designing Information Devices and Systems I&II",
+          "source": "https://csdiy.wiki/%E7%94%B5%E5%AD%90%E5%9F%BA%E7%A1%80/EE16/"
+        },
+        {
+          "slug": "signal",
+          "title": "Berkeley EE120 · 信号与系统",
+          "trail": "电子基础",
+          "terms": "Berkeley EE120 · 信号与系统 UCB EE120 : Signal and Systems signal 电子基础",
+          "subtitle": "UCB EE120 : Signal and Systems",
+          "source": "https://csdiy.wiki/%E7%94%B5%E5%AD%90%E5%9F%BA%E7%A1%80/signal/"
+        },
+        {
+          "slug": "signals-and-systems-avo",
+          "title": "MIT 6.007 · 信号与系统",
+          "trail": "电子基础",
+          "terms": "MIT 6.007 · 信号与系统 MIT 6.007 Signals and Systems Signals_and_Systems_AVO 电子基础",
+          "subtitle": "MIT 6.007 Signals and Systems",
+          "source": "https://csdiy.wiki/%E7%94%B5%E5%AD%90%E5%9F%BA%E7%A1%80/Signals_and_Systems_AVO/"
+        }
+      ]
+    },
+    {
+      "id": "algorithms",
+      "title": "数据结构与算法",
+      "entries": [
+        {
+          "slug": "cs61b",
+          "title": "Berkeley CS61B · 数据结构",
+          "trail": "数据结构与算法",
+          "terms": "Berkeley CS61B · 数据结构 UCB CS61B: Data Structures and Algorithms CS61B 数据结构与算法",
+          "subtitle": "UCB CS61B: Data Structures and Algorithms",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/CS61B/"
+        },
+        {
+          "slug": "algo",
+          "title": "Princeton · 算法 I 与 II",
+          "trail": "数据结构与算法",
+          "terms": "Princeton · 算法 I 与 II Coursera: Algorithms I & II Algo 数据结构与算法",
+          "subtitle": "Coursera: Algorithms I & II",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/Algo/"
+        },
+        {
+          "slug": "6-006",
+          "title": "MIT 6.006 · 算法导论",
+          "trail": "数据结构与算法",
+          "terms": "MIT 6.006 · 算法导论 MIT 6.006: Introduction to Algorithms 6.006 数据结构与算法",
+          "subtitle": "MIT 6.006: Introduction to Algorithms",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/6.006/"
+        },
+        {
+          "slug": "6-046",
+          "title": "MIT 6.046 · 算法设计与分析",
+          "trail": "数据结构与算法",
+          "terms": "MIT 6.046 · 算法设计与分析 MIT 6.046: Design and Analysis of Algorithms 6.046 数据结构与算法",
+          "subtitle": "MIT 6.046: Design and Analysis of Algorithms",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/6.046/"
+        },
+        {
+          "slug": "cs170",
+          "title": "Berkeley CS170 · 高效算法与难解问题",
+          "trail": "数据结构与算法",
+          "terms": "Berkeley CS170 · 高效算法与难解问题 UCB CS170: Efficient Algorithms and Intractable Problems CS170 数据结构与算法",
+          "subtitle": "UCB CS170: Efficient Algorithms and Intractable Problems",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/CS170/"
+        }
+      ]
+    },
+    {
+      "id": "software-engineering",
+      "title": "软件工程",
+      "entries": [
+        {
+          "slug": "6031",
+          "title": "MIT 6.031 · 软件构造",
+          "trail": "软件工程",
+          "terms": "MIT 6.031 · 软件构造 MIT 6.031: Software Construction 6031 软件工程",
+          "subtitle": "MIT 6.031: Software Construction",
+          "source": "https://csdiy.wiki/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/6031/"
+        },
+        {
+          "slug": "cs169",
+          "title": "Berkeley CS169 · 软件工程",
+          "trail": "软件工程",
+          "terms": "Berkeley CS169 · 软件工程 UCB CS169: software engineering CS169 软件工程",
+          "subtitle": "UCB CS169: software engineering",
+          "source": "https://csdiy.wiki/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/CS169/"
+        },
+        {
+          "slug": "17803",
+          "title": "CMU 17-803 · 实证研究方法",
+          "trail": "软件工程",
+          "terms": "CMU 17-803 · 实证研究方法 CMU 17-803: Empirical Methods 17803 软件工程",
+          "subtitle": "CMU 17-803: Empirical Methods",
+          "source": "https://csdiy.wiki/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/17803/"
+        }
+      ]
+    },
+    {
+      "id": "computer-systems",
+      "title": "计算机系统基础",
+      "entries": [
+        {
+          "slug": "csapp",
+          "title": "CMU 15-213 · 深入理解计算机系统",
+          "trail": "计算机系统基础",
+          "terms": "CMU 15-213 · 深入理解计算机系统 CMU 15-213: CSAPP CSAPP 计算机系统基础",
+          "subtitle": "CMU 15-213: CSAPP",
+          "source": "https://csdiy.wiki/",
+          "sourceLabel": "CSDIY 原指南"
+        },
+        {
+          "slug": "cs110",
+          "title": "Stanford CS110 · 计算机系统原理",
+          "trail": "计算机系统基础",
+          "terms": "Stanford CS110 · 计算机系统原理 Stanford CS110: Principles of Computer Systems CS110 计算机系统基础",
+          "subtitle": "Stanford CS110: Principles of Computer Systems",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/CS110/"
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "体系结构",
+      "entries": [
+        {
+          "slug": "n2t",
+          "title": "Nand2Tetris · 从逻辑门到计算机",
+          "trail": "体系结构",
+          "terms": "Nand2Tetris · 从逻辑门到计算机 Coursera: Nand2Tetris N2T 体系结构",
+          "subtitle": "Coursera: Nand2Tetris",
+          "source": "https://csdiy.wiki/%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84/N2T/"
+        },
+        {
+          "slug": "cs61c",
+          "title": "Berkeley CS61C · 计算机体系结构",
+          "trail": "体系结构",
+          "terms": "Berkeley CS61C · 计算机体系结构 UCB CS61C: Great Ideas in Computer Architecture CS61C 体系结构",
+          "subtitle": "UCB CS61C: Great Ideas in Computer Architecture",
+          "source": "https://csdiy.wiki/%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84/CS61C/"
+        },
+        {
+          "slug": "ddca",
+          "title": "ETH Zürich · 数字设计与计算机体系结构",
+          "trail": "体系结构",
+          "terms": "ETH Zürich · 数字设计与计算机体系结构 ETHz: Digital Design and Computer Architecture DDCA 体系结构",
+          "subtitle": "ETHz: Digital Design and Computer Architecture",
+          "source": "https://csdiy.wiki/%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84/DDCA/"
+        },
+        {
+          "slug": "ca",
+          "title": "ETH Zürich · 计算机体系结构",
+          "trail": "体系结构",
+          "terms": "ETH Zürich · 计算机体系结构 ETHz: Computer Architecture CA 体系结构",
+          "subtitle": "ETHz: Computer Architecture",
+          "source": "https://csdiy.wiki/%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84/CA/"
+        }
+      ]
+    },
+    {
+      "id": "operating-systems",
+      "title": "操作系统",
+      "entries": [
+        {
+          "slug": "mit6-s081",
+          "title": "MIT 6.1810（原 6.S081）· 操作系统工程",
+          "trail": "操作系统",
+          "terms": "MIT 6.1810（原 6.S081）· 操作系统工程 MIT 6.1810 (6.S081): Operating System Engineering MIT6.S081 操作系统",
+          "subtitle": "MIT 6.1810 (6.S081): Operating System Engineering",
+          "source": "https://csdiy.wiki/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/MIT6.S081/"
+        },
+        {
+          "slug": "cs162",
+          "title": "Berkeley CS162 · 操作系统与系统编程",
+          "trail": "操作系统",
+          "terms": "Berkeley CS162 · 操作系统与系统编程 UCB CS162: Operating Systems and Systems Programming CS162 操作系统",
+          "subtitle": "UCB CS162: Operating Systems and Systems Programming",
+          "source": "https://csdiy.wiki/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CS162/"
+        },
+        {
+          "slug": "njuos",
+          "title": "南京大学 · 操作系统设计与实现",
+          "trail": "操作系统",
+          "terms": "南京大学 · 操作系统设计与实现 NJU OS: Operating System Design and Implementation NJUOS 操作系统",
+          "subtitle": "NJU OS: Operating System Design and Implementation",
+          "source": "https://csdiy.wiki/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/NJUOS/"
+        },
+        {
+          "slug": "hitos",
+          "title": "哈尔滨工业大学 · 操作系统",
+          "trail": "操作系统",
+          "terms": "哈尔滨工业大学 · 操作系统 HIT OS: Operating System HITOS 操作系统",
+          "subtitle": "HIT OS: Operating System",
+          "source": "https://csdiy.wiki/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/HITOS/"
+        }
+      ]
+    },
+    {
+      "id": "parallel-distributed",
+      "title": "并行与分布式系统",
+      "entries": [
+        {
+          "slug": "cs149",
+          "title": "CMU 15-418 / Stanford CS149 · 并行计算",
+          "trail": "并行与分布式系统",
+          "terms": "CMU 15-418 / Stanford CS149 · 并行计算 CMU 15-418/Stanford CS149: Parallel Computing CS149 并行与分布式系统",
+          "subtitle": "CMU 15-418/Stanford CS149: Parallel Computing",
+          "source": "https://csdiy.wiki/%E5%B9%B6%E8%A1%8C%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F/CS149/"
+        },
+        {
+          "slug": "mit6-824",
+          "title": "MIT 6.5840（原 6.824）· 分布式系统",
+          "trail": "并行与分布式系统",
+          "terms": "MIT 6.5840（原 6.824）· 分布式系统 MIT 6.5840 (6.824): Distributed System MIT6.824 并行与分布式系统",
+          "subtitle": "MIT 6.5840 (6.824): Distributed System",
+          "source": "https://csdiy.wiki/%E5%B9%B6%E8%A1%8C%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F/MIT6.824/"
+        }
+      ]
+    },
+    {
+      "id": "systems-security",
+      "title": "计算机系统安全",
+      "entries": [
+        {
+          "slug": "cs161",
+          "title": "Berkeley CS161 · 计算机安全",
+          "trail": "计算机系统安全",
+          "terms": "Berkeley CS161 · 计算机安全 UCB CS161: Computer Security CS161 计算机系统安全",
+          "subtitle": "UCB CS161: Computer Security",
+          "source": "https://csdiy.wiki/",
+          "sourceLabel": "CSDIY 原指南"
+        },
+        {
+          "slug": "mit6-1600",
+          "title": "MIT 6.1600 · 计算机安全基础",
+          "trail": "计算机系统安全",
+          "terms": "MIT 6.1600 · 计算机安全基础 MIT 6.1600: Foundations of Computer Security MIT6.1600 计算机系统安全",
+          "subtitle": "MIT 6.1600: Foundations of Computer Security",
+          "source": "https://csdiy.wiki/",
+          "sourceLabel": "CSDIY 原指南"
+        },
+        {
+          "slug": "mit6-858",
+          "title": "MIT 6.858 · 计算机系统安全",
+          "trail": "计算机系统安全",
+          "terms": "MIT 6.858 · 计算机系统安全 MIT 6.858: Computer System Security MIT6.858 计算机系统安全",
+          "subtitle": "MIT 6.858: Computer System Security",
+          "source": "https://csdiy.wiki/",
+          "sourceLabel": "CSDIY 原指南"
+        },
+        {
+          "slug": "cse365",
+          "title": "ASU CSE365 · 网络安全导论",
+          "trail": "计算机系统安全",
+          "terms": "ASU CSE365 · 网络安全导论 ASU CSE365: Introduction to Cybersecurity CSE365 计算机系统安全",
+          "subtitle": "ASU CSE365: Introduction to Cybersecurity",
+          "source": "https://csdiy.wiki/",
+          "sourceLabel": "CSDIY 原指南"
+        },
+        {
+          "slug": "cse466",
+          "title": "ASU CSE466 · 计算机系统安全",
+          "trail": "计算机系统安全",
+          "terms": "ASU CSE466 · 计算机系统安全 ASU CSE466: Computer Systems Security CSE466 计算机系统安全",
+          "subtitle": "ASU CSE466: Computer Systems Security",
+          "source": "https://csdiy.wiki/",
+          "sourceLabel": "CSDIY 原指南"
+        },
+        {
+          "slug": "seedlabs",
+          "title": "Syracuse SEED Labs · 系统安全实验",
+          "trail": "计算机系统安全",
+          "terms": "Syracuse SEED Labs · 系统安全实验 SU SEED Labs SEEDLabs 计算机系统安全",
+          "subtitle": "SU SEED Labs",
+          "source": "https://csdiy.wiki/",
+          "sourceLabel": "CSDIY 原指南"
+        }
+      ]
+    },
+    {
+      "id": "networking",
+      "title": "计算机网络",
+      "entries": [
+        {
+          "slug": "cs168",
+          "title": "Berkeley CS168 · 互联网体系结构与协议",
+          "trail": "计算机网络",
+          "terms": "Berkeley CS168 · 互联网体系结构与协议 UCB CS168: Introduction to the Internet: Architecture and Protocols CS168 计算机网络",
+          "subtitle": "UCB CS168: Introduction to the Internet: Architecture and Protocols",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/CS168/"
+        },
+        {
+          "slug": "cs144",
+          "title": "Stanford CS144 · 计算机网络",
+          "trail": "计算机网络",
+          "terms": "Stanford CS144 · 计算机网络 Stanford CS144: Computer Network CS144 计算机网络",
+          "subtitle": "Stanford CS144: Computer Network",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/CS144/"
+        },
+        {
+          "slug": "topdown-ustc",
+          "title": "中国科学技术大学 · 计算机网络（自顶向下）",
+          "trail": "计算机网络",
+          "terms": "中国科学技术大学 · 计算机网络（自顶向下） USTC Computer Networking:A Top-Down Approach topdown_ustc 计算机网络",
+          "subtitle": "USTC Computer Networking:A Top-Down Approach",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/topdown_ustc/"
+        },
+        {
+          "slug": "topdown",
+          "title": "计算机网络 · 自顶向下方法",
+          "trail": "计算机网络",
+          "terms": "计算机网络 · 自顶向下方法 Computer Networking: A Top-Down Approach topdown 计算机网络",
+          "subtitle": "Computer Networking: A Top-Down Approach",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/topdown/"
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "title": "数据库系统",
+      "entries": [
+        {
+          "slug": "cs186",
+          "title": "Berkeley CS186 · 数据库系统导论",
+          "trail": "数据库系统",
+          "terms": "Berkeley CS186 · 数据库系统导论 UCB CS186: Introduction to Database System CS186 数据库系统",
+          "subtitle": "UCB CS186: Introduction to Database System",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CS186/"
+        },
+        {
+          "slug": "15445",
+          "title": "CMU 15-445 · 数据库系统",
+          "trail": "数据库系统",
+          "terms": "CMU 15-445 · 数据库系统 CMU 15-445: Database Systems 15445 数据库系统",
+          "subtitle": "CMU 15-445: Database Systems",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/15445/"
+        },
+        {
+          "slug": "cs122",
+          "title": "Caltech CS122 · 数据库系统实现",
+          "trail": "数据库系统",
+          "terms": "Caltech CS122 · 数据库系统实现 Caltech CS122: Database System Implementation CS122 数据库系统",
+          "subtitle": "Caltech CS122: Database System Implementation",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CS122/"
+        },
+        {
+          "slug": "cs346",
+          "title": "Stanford CS346 · 数据库系统实现",
+          "trail": "数据库系统",
+          "terms": "Stanford CS346 · 数据库系统实现 Stanford CS346: Database System Implementation CS346 数据库系统",
+          "subtitle": "Stanford CS346: Database System Implementation",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CS346/"
+        },
+        {
+          "slug": "15799",
+          "title": "CMU 15-799 · 数据库系统专题",
+          "trail": "数据库系统",
+          "terms": "CMU 15-799 · 数据库系统专题 CMU 15-799: Special Topics in Database Systems 15799 数据库系统",
+          "subtitle": "CMU 15-799: Special Topics in Database Systems",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/15799/"
+        }
+      ]
+    },
+    {
+      "id": "compilers",
+      "title": "编译原理",
+      "entries": [
+        {
+          "slug": "pku-compilers",
+          "title": "北京大学 · 编译原理实践",
+          "trail": "编译原理",
+          "terms": "北京大学 · 编译原理实践 PKU 编译原理实践 PKU-Compilers 编译原理",
+          "subtitle": "PKU 编译原理实践",
+          "source": "https://csdiy.wiki/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/PKU-Compilers/"
+        },
+        {
+          "slug": "cs143",
+          "title": "Stanford CS143 · 编译原理",
+          "trail": "编译原理",
+          "terms": "Stanford CS143 · 编译原理 Stanford CS143: Compilers CS143 编译原理",
+          "subtitle": "Stanford CS143: Compilers",
+          "source": "https://csdiy.wiki/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/CS143/"
+        },
+        {
+          "slug": "nju-compilers",
+          "title": "南京大学 · 编译原理",
+          "trail": "编译原理",
+          "terms": "南京大学 · 编译原理 NJU 编译原理 NJU-Compilers 编译原理",
+          "subtitle": "NJU 编译原理",
+          "source": "https://csdiy.wiki/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/NJU-Compilers/"
+        },
+        {
+          "slug": "cs420",
+          "title": "KAIST CS420 · 编译器设计",
+          "trail": "编译原理",
+          "terms": "KAIST CS420 · 编译器设计 KAIST CS420: Compiler Design CS420 编译原理",
+          "subtitle": "KAIST CS420: Compiler Design",
+          "source": "https://csdiy.wiki/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/CS420/"
+        },
+        {
+          "slug": "ustc-compilers",
+          "title": "中国科学技术大学 · 编译原理与技术",
+          "trail": "编译原理",
+          "terms": "中国科学技术大学 · 编译原理与技术 USTC 编译原理与技术 USTC-Compilers 编译原理",
+          "subtitle": "USTC 编译原理与技术",
+          "source": "https://csdiy.wiki/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/USTC-Compilers/"
+        },
+        {
+          "slug": "sjtu-compilers",
+          "title": "上海交通大学 · 编译原理",
+          "trail": "编译原理",
+          "terms": "上海交通大学 · 编译原理 SJTU 编译原理 SJTU-Compilers 编译原理",
+          "subtitle": "SJTU 编译原理",
+          "source": "https://csdiy.wiki/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/SJTU-Compilers/"
+        }
+      ]
+    },
+    {
+      "id": "programming-languages",
+      "title": "编程语言设计与分析",
+      "entries": [
+        {
+          "slug": "cs242",
+          "title": "Stanford CS242 · 编程语言",
+          "trail": "编程语言设计与分析",
+          "terms": "Stanford CS242 · 编程语言 Stanford CS242: Programming Languages CS242 编程语言设计与分析",
+          "subtitle": "Stanford CS242: Programming Languages",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%88%86%E6%9E%90/CS242/"
+        },
+        {
+          "slug": "nju-softwareanalysis",
+          "title": "南京大学 · 软件分析",
+          "trail": "编程语言设计与分析",
+          "terms": "南京大学 · 软件分析 NJU 软件分析 NJU-SoftwareAnalysis 编程语言设计与分析",
+          "subtitle": "NJU 软件分析",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%88%86%E6%9E%90/NJU-SoftwareAnalysis/"
+        },
+        {
+          "slug": "pku-softwareanalysis",
+          "title": "北京大学 · 软件分析技术",
+          "trail": "编程语言设计与分析",
+          "terms": "北京大学 · 软件分析技术 PKU 软件分析 PKU-SoftwareAnalysis 编程语言设计与分析",
+          "subtitle": "PKU 软件分析",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%88%86%E6%9E%90/PKU-SoftwareAnalysis/"
+        },
+        {
+          "slug": "cambridge-semantics",
+          "title": "Cambridge · 编程语言语义",
+          "trail": "编程语言设计与分析",
+          "terms": "Cambridge · 编程语言语义 Cambridge: Semantics of Programming Languages Cambridge-Semantics 编程语言设计与分析",
+          "subtitle": "Cambridge: Semantics of Programming Languages",
+          "source": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%88%86%E6%9E%90/Cambridge-Semantics/"
+        }
+      ]
+    },
+    {
+      "id": "graphics",
+      "title": "计算机图形学",
+      "entries": [
+        {
+          "slug": "games101",
+          "title": "GAMES101 · 现代计算机图形学入门",
+          "trail": "计算机图形学",
+          "terms": "GAMES101 · 现代计算机图形学入门 GAMES101 GAMES101 计算机图形学",
+          "subtitle": "GAMES101",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/GAMES101/"
+        },
+        {
+          "slug": "games202",
+          "title": "GAMES202 · 高质量实时渲染",
+          "trail": "计算机图形学",
+          "terms": "GAMES202 · 高质量实时渲染 GAMES202 GAMES202 计算机图形学",
+          "subtitle": "GAMES202",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/GAMES202/"
+        },
+        {
+          "slug": "games103",
+          "title": "GAMES103 · 基于物理的计算机动画入门",
+          "trail": "计算机图形学",
+          "terms": "GAMES103 · 基于物理的计算机动画入门 GAMES103 GAMES103 计算机图形学",
+          "subtitle": "GAMES103",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/GAMES103/"
+        },
+        {
+          "slug": "cs148",
+          "title": "Stanford CS148 · 计算机图形学与图像",
+          "trail": "计算机图形学",
+          "terms": "Stanford CS148 · 计算机图形学与图像 Stanford CS148 CS148 计算机图形学",
+          "subtitle": "Stanford CS148",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/CS148/"
+        },
+        {
+          "slug": "15462",
+          "title": "CMU 15-462 · 计算机图形学",
+          "trail": "计算机图形学",
+          "terms": "CMU 15-462 · 计算机图形学 CMU 15-462 15462 计算机图形学",
+          "subtitle": "CMU 15-462",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/15462/"
+        },
+        {
+          "slug": "ustc-computergraphics",
+          "title": "中国科学技术大学 · 计算机图形学",
+          "trail": "计算机图形学",
+          "terms": "中国科学技术大学 · 计算机图形学 USTC CG USTC ComputerGraphics 计算机图形学",
+          "subtitle": "USTC CG",
+          "source": "https://csdiy.wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/USTC%20ComputerGraphics/"
+        }
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Web 开发",
+      "entries": [
+        {
+          "slug": "mitweb",
+          "title": "MIT Web Lab · Web 开发入门",
+          "trail": "Web开发",
+          "terms": "MIT Web Lab · Web 开发入门 MIT web development course mitweb Web开发",
+          "subtitle": "MIT web development course",
+          "source": "https://csdiy.wiki/Web%E5%BC%80%E5%8F%91/mitweb/"
+        },
+        {
+          "slug": "cs142",
+          "title": "Stanford CS142 · Web 应用",
+          "trail": "Web开发",
+          "terms": "Stanford CS142 · Web 应用 Stanford CS142: Web Applications CS142 Web开发",
+          "subtitle": "Stanford CS142: Web Applications",
+          "source": "https://csdiy.wiki/Web%E5%BC%80%E5%8F%91/CS142/"
+        },
+        {
+          "slug": "fullstackopen",
+          "title": "赫尔辛基大学 · Full Stack Open 全栈开发",
+          "trail": "Web开发",
+          "terms": "赫尔辛基大学 · Full Stack Open 全栈开发 University of Helsinki: Full Stack open 2022 fullstackopen Web开发",
+          "subtitle": "University of Helsinki: Full Stack open 2022",
+          "source": "https://csdiy.wiki/Web%E5%BC%80%E5%8F%91/fullstackopen/"
+        },
+        {
+          "slug": "cs571",
+          "title": "CS571 · 用 React 与 React Native 构建用户界面",
+          "trail": "Web开发",
+          "terms": "CS571 · 用 React 与 React Native 构建用户界面 CS571 Building UI (React & React Native) CS571 Web开发",
+          "subtitle": "CS571 Building UI (React & React Native)",
+          "source": "https://csdiy.wiki/Web%E5%BC%80%E5%8F%91/CS571/"
+        }
+      ]
+    },
+    {
+      "id": "data-science",
+      "title": "数据科学",
+      "entries": [
+        {
+          "slug": "data100",
+          "title": "Berkeley Data 100 · 数据科学原理与技术",
+          "trail": "数据科学",
+          "terms": "Berkeley Data 100 · 数据科学原理与技术 UCB Data100: Principles and Techniques of Data Science Data100 数据科学",
+          "subtitle": "UCB Data100: Principles and Techniques of Data Science",
+          "source": "https://csdiy.wiki/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/Data100/"
+        }
+      ]
+    },
+    {
+      "id": "artificial-intelligence",
+      "title": "人工智能",
+      "entries": [
+        {
+          "slug": "zero-to-hero",
+          "title": "Andrej Karpathy · 神经网络从零开始",
+          "trail": "人工智能",
+          "terms": "Andrej Karpathy · 神经网络从零开始 Neural Networks: Zero to Hero Neural Networks：Zero to Hero 人工智能",
+          "subtitle": "Neural Networks: Zero to Hero",
+          "source": "https://csdiy.wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/Neural%20Networks%EF%BC%9AZero%20to%20Hero/"
+        },
+        {
+          "slug": "cs50-ai",
+          "title": "Harvard CS50 AI · 用 Python 学人工智能",
+          "trail": "人工智能",
+          "terms": "Harvard CS50 AI · 用 Python 学人工智能 Harvard CS50's Introduction to AI with Python CS50 人工智能",
+          "subtitle": "Harvard CS50's Introduction to AI with Python",
+          "source": "https://csdiy.wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/CS50/"
+        },
+        {
+          "slug": "cs188",
+          "title": "Berkeley CS188 · 人工智能导论",
+          "trail": "人工智能",
+          "terms": "Berkeley CS188 · 人工智能导论 UCB CS188: Introduction to Artificial Intelligence CS188 人工智能",
+          "subtitle": "UCB CS188: Introduction to Artificial Intelligence",
+          "source": "https://csdiy.wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/CS188/"
+        }
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "title": "机器学习",
+      "entries": [
+        {
+          "slug": "ml",
+          "title": "Coursera · 吴恩达机器学习",
+          "trail": "机器学习",
+          "terms": "Coursera · 吴恩达机器学习 Coursera: Machine Learning ML 机器学习",
+          "subtitle": "Coursera: Machine Learning",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/ML/"
+        },
+        {
+          "slug": "cs229",
+          "title": "Stanford CS229 · 机器学习",
+          "trail": "机器学习",
+          "terms": "Stanford CS229 · 机器学习 Stanford CS229: Machine Learning CS229 机器学习",
+          "subtitle": "Stanford CS229: Machine Learning",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS229/"
+        },
+        {
+          "slug": "cs189",
+          "title": "Berkeley CS189 · 机器学习导论",
+          "trail": "机器学习",
+          "terms": "Berkeley CS189 · 机器学习导论 UCB CS189: Introduction to Machine Learning CS189 机器学习",
+          "subtitle": "UCB CS189: Introduction to Machine Learning",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS189/"
+        }
+      ]
+    },
+    {
+      "id": "ml-systems",
+      "title": "机器学习系统",
+      "entries": [
+        {
+          "slug": "cmu15-442",
+          "title": "CMU 15-442 / 642 · 机器学习系统",
+          "trail": "机器学习系统",
+          "terms": "CMU 15-442 / 642 · 机器学习系统 CMU 15-442/642: Machine Learning Systems CMU15-442 机器学习系统",
+          "subtitle": "CMU 15-442/642: Machine Learning Systems",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CMU15-442/"
+        },
+        {
+          "slug": "aics",
+          "title": "智能计算系统",
+          "trail": "机器学习系统",
+          "terms": "智能计算系统 智能计算系统 AICS 机器学习系统",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/AICS/"
+        },
+        {
+          "slug": "cmu10-414",
+          "title": "CMU 10-414 / 714 · 深度学习系统",
+          "trail": "机器学习系统",
+          "terms": "CMU 10-414 / 714 · 深度学习系统 CMU 10-414/714: Deep Learning Systems CMU10-414 机器学习系统",
+          "subtitle": "CMU 10-414/714: Deep Learning Systems",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CMU10-414/"
+        },
+        {
+          "slug": "eml",
+          "title": "MIT 6.5940 · TinyML 与高效深度学习计算",
+          "trail": "机器学习系统",
+          "terms": "MIT 6.5940 · TinyML 与高效深度学习计算 MIT6.5940: TinyML and Efficient Deep Learning Computing EML 机器学习系统",
+          "subtitle": "MIT6.5940: TinyML and Efficient Deep Learning Computing",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/EML/"
+        },
+        {
+          "slug": "mlc",
+          "title": "MLC · 机器学习编译",
+          "trail": "机器学习系统",
+          "terms": "MLC · 机器学习编译 Machine Learning Compilation MLC 机器学习系统",
+          "subtitle": "Machine Learning Compilation",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/MLC/"
+        },
+        {
+          "slug": "cse234",
+          "title": "UCSD CSE234 · 面向机器学习的数据系统",
+          "trail": "机器学习系统",
+          "terms": "UCSD CSE234 · 面向机器学习的数据系统 UCSD CSE234: Data Systems for Machine Learning CSE234 机器学习系统",
+          "subtitle": "UCSD CSE234: Data Systems for Machine Learning",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CSE234/"
+        }
+      ]
+    },
+    {
+      "id": "deep-learning",
+      "title": "深度学习",
+      "entries": [
+        {
+          "slug": "cs230",
+          "title": "Coursera · 深度学习专项课程",
+          "trail": "深度学习",
+          "terms": "Coursera · 深度学习专项课程 Coursera: Deep Learning CS230 深度学习",
+          "subtitle": "Coursera: Deep Learning",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS230/"
+        },
+        {
+          "slug": "lhy",
+          "title": "台湾大学 · 李宏毅机器学习",
+          "trail": "深度学习",
+          "terms": "台湾大学 · 李宏毅机器学习 国立台湾大学: 李宏毅机器学习 LHY 深度学习",
+          "subtitle": "国立台湾大学: 李宏毅机器学习",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/LHY/"
+        },
+        {
+          "slug": "cmu11-785",
+          "title": "CMU 11-785 · 深度学习导论",
+          "trail": "深度学习",
+          "terms": "CMU 11-785 · 深度学习导论 CMU 11-785: Introduction to Deep Learning CMU11-785 深度学习",
+          "subtitle": "CMU 11-785: Introduction to Deep Learning",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CMU11-785/"
+        },
+        {
+          "slug": "mit6-7960",
+          "title": "MIT 6.7960 · 深度学习",
+          "trail": "深度学习",
+          "terms": "MIT 6.7960 · 深度学习 MIT 6.7960: Deep Learning MIT6-7960 深度学习",
+          "subtitle": "MIT 6.7960: Deep Learning",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/MIT6-7960/"
+        },
+        {
+          "slug": "nyu-dlsp21",
+          "title": "NYU · 深度学习",
+          "trail": "深度学习",
+          "terms": "NYU · 深度学习 NYU DLSP21: NYU Deep Learning Spring 2021 NYU-DLSP21 深度学习",
+          "subtitle": "NYU DLSP21: NYU Deep Learning Spring 2021",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/NYU-DLSP21/"
+        },
+        {
+          "slug": "eecs498-007",
+          "title": "Michigan EECS 498-007 / 598-005 · 计算机视觉深度学习",
+          "trail": "深度学习",
+          "terms": "Michigan EECS 498-007 / 598-005 · 计算机视觉深度学习 UMich EECS 498-007 / 598-005: Deep Learning for Computer Vision EECS498-007 深度学习",
+          "subtitle": "UMich EECS 498-007 / 598-005: Deep Learning for Computer Vision",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/EECS498-007/"
+        },
+        {
+          "slug": "cs231",
+          "title": "Stanford CS231n · 视觉识别与卷积神经网络",
+          "trail": "深度学习",
+          "terms": "Stanford CS231n · 视觉识别与卷积神经网络 Stanford CS231n: CNN for Visual Recognition CS231 深度学习",
+          "subtitle": "Stanford CS231n: CNN for Visual Recognition",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS231/"
+        },
+        {
+          "slug": "cs224n",
+          "title": "Stanford CS224n · 深度学习与自然语言处理",
+          "trail": "深度学习",
+          "terms": "Stanford CS224n · 深度学习与自然语言处理 Stanford CS224n: Natural Language Processing CS224n 深度学习",
+          "subtitle": "Stanford CS224n: Natural Language Processing",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS224n/"
+        },
+        {
+          "slug": "cs224w",
+          "title": "Stanford CS224W · 图机器学习",
+          "trail": "深度学习",
+          "terms": "Stanford CS224W · 图机器学习 Stanford CS224w: Machine Learning with Graphs CS224w 深度学习",
+          "subtitle": "Stanford CS224w: Machine Learning with Graphs",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS224w/"
+        },
+        {
+          "slug": "cs285",
+          "title": "Berkeley CS285 · 深度强化学习",
+          "trail": "深度学习",
+          "terms": "Berkeley CS285 · 深度强化学习 UCB CS285: Deep Reinforcement Learning CS285 深度学习",
+          "subtitle": "UCB CS285: Deep Reinforcement Learning",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS285/"
+        }
+      ]
+    },
+    {
+      "id": "generative-models",
+      "title": "深度生成模型",
+      "entries": [
+        {
+          "slug": "mit6-s184",
+          "title": "MIT 6.S184 · 随机微分方程与生成式 AI",
+          "trail": "深度生成模型",
+          "terms": "MIT 6.S184 · 随机微分方程与生成式 AI MIT 6.S184: Generative AI with Stochastic Differential Equations MIT6.S184 深度生成模型",
+          "subtitle": "MIT 6.S184: Generative AI with Stochastic Differential Equations",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/MIT6.S184/"
+        },
+        {
+          "slug": "cmu11-868",
+          "title": "CMU 11-868 · 大语言模型系统",
+          "trail": "深度生成模型 / 大语言模型",
+          "terms": "CMU 11-868 · 大语言模型系统 CMU 11-868: Large Language Model System CMU11-868 深度生成模型 大语言模型",
+          "subtitle": "CMU 11-868: Large Language Model System",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/CMU11-868/"
+        },
+        {
+          "slug": "cmu11-667",
+          "title": "CMU 11-667 · 大语言模型方法与应用",
+          "trail": "深度生成模型 / 大语言模型",
+          "terms": "CMU 11-667 · 大语言模型方法与应用 CMU 11-667: Large Language Models: Methods and Applications CMU11-667 深度生成模型 大语言模型",
+          "subtitle": "CMU 11-667: Large Language Models: Methods and Applications",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/CMU11-667/"
+        },
+        {
+          "slug": "cmu11-711",
+          "title": "CMU 11-711 · 高级自然语言处理",
+          "trail": "深度生成模型 / 大语言模型",
+          "terms": "CMU 11-711 · 高级自然语言处理 CMU 11-711: Advanced Natural Language Processing CMU11-711 深度生成模型 大语言模型",
+          "subtitle": "CMU 11-711: Advanced Natural Language Processing",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/CMU11-711/"
+        },
+        {
+          "slug": "cmu15-779",
+          "title": "CMU 15-779 · 机器学习系统专题（大语言模型）",
+          "trail": "深度生成模型 / 大语言模型",
+          "terms": "CMU 15-779 · 机器学习系统专题（大语言模型） CMU 15-779: Advanced Topics in Machine Learning Systems (LLM Edition) CMU15-779 深度生成模型 大语言模型",
+          "subtitle": "CMU 15-779: Advanced Topics in Machine Learning Systems (LLM Edition)",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/CMU15-779/"
+        }
+      ]
+    },
+    {
+      "id": "advanced-ml",
+      "title": "机器学习进阶",
+      "entries": [
+        {
+          "slug": "cmu10-708",
+          "title": "CMU 10-708 · 概率图模型",
+          "trail": "机器学习进阶",
+          "terms": "CMU 10-708 · 概率图模型 CMU 10-708: Probabilistic Graphical Models CMU10-708 机器学习进阶",
+          "subtitle": "CMU 10-708: Probabilistic Graphical Models",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%BF%9B%E9%98%B6/CMU10-708/"
+        },
+        {
+          "slug": "stat8201",
+          "title": "Columbia STAT 8201 · 深度生成模型",
+          "trail": "机器学习进阶",
+          "terms": "Columbia STAT 8201 · 深度生成模型 Columbia STAT 8201: Deep Generative Models STAT8201 机器学习进阶",
+          "subtitle": "Columbia STAT 8201: Deep Generative Models",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%BF%9B%E9%98%B6/STAT8201/"
+        },
+        {
+          "slug": "sta4273",
+          "title": "Toronto STA 4273 · 期望最小化",
+          "trail": "机器学习进阶",
+          "terms": "Toronto STA 4273 · 期望最小化 U Toronto STA 4273 Winter 2021: Minimizing Expectations STA4273 机器学习进阶",
+          "subtitle": "U Toronto STA 4273 Winter 2021: Minimizing Expectations",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%BF%9B%E9%98%B6/STA4273/"
+        },
+        {
+          "slug": "cs229m",
+          "title": "Stanford STATS214 / CS229M · 机器学习理论",
+          "trail": "机器学习进阶",
+          "terms": "Stanford STATS214 / CS229M · 机器学习理论 Stanford STATS214 / CS229M: Machine Learning Theory CS229M 机器学习进阶",
+          "subtitle": "Stanford STATS214 / CS229M: Machine Learning Theory",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%BF%9B%E9%98%B6/CS229M/"
+        }
+      ]
+    }
+  ],
+  "companions": [
+    {
+      "title": "导读与书单",
+      "entries": [
+        {
+          "slug": "preface",
+          "title": "前言",
+          "trail": "导读",
+          "source": "https://csdiy.wiki/"
+        },
+        {
+          "slug": "how-to-use",
+          "title": "如何使用这本书",
+          "trail": "导读",
+          "source": "https://csdiy.wiki/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/"
+        },
+        {
+          "slug": "study-plan",
+          "title": "CS 学习规划",
+          "trail": "导读",
+          "source": "https://csdiy.wiki/CS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/"
+        },
+        {
+          "slug": "books",
+          "title": "推荐书单",
+          "trail": "导读",
+          "source": "https://csdiy.wiki/%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90/"
+        },
+        {
+          "slug": "afterword",
+          "title": "后记",
+          "trail": "导读",
+          "source": "https://csdiy.wiki/%E5%90%8E%E8%AE%B0/"
+        }
+      ]
+    },
+    {
+      "title": "专题学习路线",
+      "entries": [
+        {
+          "slug": "generative-roadmap",
+          "title": "深度生成模型学习路线",
+          "trail": "深度生成模型",
+          "source": "https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/roadmap/"
+        },
+        {
+          "slug": "advanced-ml-roadmap",
+          "title": "机器学习进阶学习路线",
+          "trail": "机器学习进阶",
+          "source": "https://csdiy.wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%BF%9B%E9%98%B6/roadmap/"
+        }
+      ]
+    },
+    {
+      "title": "学习工具",
+      "entries": [
+        {
+          "slug": "network-access",
+          "title": "网络资料访问",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/",
+          "sourceLabel": "CSDIY 原指南"
+        },
+        {
+          "slug": "vim",
+          "title": "Vim",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Vim/"
+        },
+        {
+          "slug": "emacs",
+          "title": "Emacs",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Emacs/"
+        },
+        {
+          "slug": "git",
+          "title": "Git",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Git/"
+        },
+        {
+          "slug": "github",
+          "title": "GitHub",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/GitHub/"
+        },
+        {
+          "slug": "gnu-make",
+          "title": "GNU Make",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/GNU_Make/"
+        },
+        {
+          "slug": "cmake",
+          "title": "CMake",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/CMake/"
+        },
+        {
+          "slug": "latex",
+          "title": "LaTeX",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/LaTeX/"
+        },
+        {
+          "slug": "docker",
+          "title": "Docker",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Docker/"
+        },
+        {
+          "slug": "scoop",
+          "title": "Scoop",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Scoop/"
+        },
+        {
+          "slug": "workflow",
+          "title": "日常学习工作流",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/workflow/"
+        },
+        {
+          "slug": "tools",
+          "title": "实用工具箱",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/tools/"
+        },
+        {
+          "slug": "thesis",
+          "title": "毕业论文",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/thesis/"
+        },
+        {
+          "slug": "finding-sources",
+          "title": "信息检索",
+          "trail": "必学工具",
+          "source": "https://csdiy.wiki/%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/%E4%BF%A1%E6%81%AF%E6%A3%80%E7%B4%A2/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "films",
+    "title": "电影",
+    "english": "FILM",
+    "unit": "部",
+    "items": [
+      {
+        "title": "误杀",
+        "url": "https://movie.douban.com/subject/30176393/"
+      },
+      {
+        "title": "误杀3",
+        "url": "https://movie.douban.com/subject/35815771/"
+      },
+      {
+        "title": "封神第一部：朝歌风云",
+        "url": "https://movie.douban.com/subject/10604086/"
+      },
+      {
+        "title": "封神第二部：战火西岐",
+        "url": "https://movie.douban.com/subject/30181250/"
+      },
+      {
+        "title": "志愿军：雄兵出击",
+        "url": "https://movie.douban.com/subject/35496350/"
+      },
+      {
+        "title": "志愿军：存亡之战",
+        "url": "https://movie.douban.com/subject/36296618/"
+      },
+      {
+        "title": "志愿军：浴血和平",
+        "url": "https://movie.douban.com/subject/36296619/"
+      },
+      {
+        "title": "无间道",
+        "url": "https://movie.douban.com/subject/1307914/"
+      },
+      {
+        "title": "绣春刀",
+        "url": "https://movie.douban.com/subject/24745500/"
+      },
+      {
+        "title": "绣春刀II：修罗战场",
+        "url": "https://movie.douban.com/subject/26270502/"
+      },
+      {
+        "title": "剑雨",
+        "url": "https://movie.douban.com/subject/3813779/"
+      },
+      {
+        "title": "哪吒之魔童降世",
+        "url": "https://movie.douban.com/subject/26794435/"
+      },
+      {
+        "title": "哪吒之魔童闹海",
+        "url": "https://movie.douban.com/subject/34780991/"
+      },
+      {
+        "title": "笑傲江湖2：东方不败",
+        "url": "https://movie.douban.com/subject/1294417/"
+      },
+      {
+        "title": "黑鹰坠落",
+        "url": "https://movie.douban.com/subject/1291824/"
+      },
+      {
+        "title": "流浪地球",
+        "url": "https://movie.douban.com/subject/26266893/"
+      },
+      {
+        "title": "流浪地球2",
+        "url": "https://movie.douban.com/subject/35267208/"
+      },
+      {
+        "title": "肖申克的救赎",
+        "url": "https://movie.douban.com/subject/1292052/"
+      },
+      {
+        "title": "新龙门客栈",
+        "url": "https://movie.douban.com/subject/1292287/"
+      },
+      {
+        "title": "消失的她",
+        "url": "https://movie.douban.com/subject/35660795/"
+      },
+      {
+        "title": "长津湖",
+        "url": "https://movie.douban.com/subject/25845392/"
+      },
+      {
+        "title": "长津湖之水门桥",
+        "url": "https://movie.douban.com/subject/35613853/"
+      },
+      {
+        "title": "异形",
+        "url": "https://movie.douban.com/subject/1300868/"
+      },
+      {
+        "title": "异形2",
+        "url": "https://movie.douban.com/subject/1293792/"
+      },
+      {
+        "title": "普罗米修斯",
+        "url": "https://movie.douban.com/subject/3771562/"
+      },
+      {
+        "title": "恶意",
+        "url": "https://movie.douban.com/subject/36809947/",
+        "edition": "恶意（2025）"
+      },
+      {
+        "title": "F1：狂飙飞车",
+        "url": "https://movie.douban.com/subject/35689244/"
+      },
+      {
+        "title": "南京照相馆",
+        "url": "https://movie.douban.com/subject/36809864/"
+      },
+      {
+        "title": "明日边缘",
+        "url": "https://movie.douban.com/subject/4746257/"
+      },
+      {
+        "title": "致命弯道",
+        "url": "https://movie.douban.com/subject/1303847/",
+        "edition": "致命弯道（2003）"
+      },
+      {
+        "title": "捕风追影",
+        "url": "https://movie.douban.com/subject/36600459/"
+      },
+      {
+        "title": "军舰岛",
+        "url": "https://movie.douban.com/subject/26445216/"
+      },
+      {
+        "title": "硫磺岛的来信",
+        "url": "https://movie.douban.com/subject/1917171/"
+      },
+      {
+        "title": "刀的哲学",
+        "url": "https://movie.douban.com/subject/2083861/"
+      },
+      {
+        "title": "拯救大兵瑞恩",
+        "url": "https://movie.douban.com/subject/1292849/"
+      },
+      {
+        "title": "黑太阳731",
+        "url": "https://movie.douban.com/subject/1401124/"
+      },
+      {
+        "title": "黑太阳南京大屠杀",
+        "url": "https://movie.douban.com/subject/1919098/"
+      },
+      {
+        "title": "万里归途",
+        "url": "https://movie.douban.com/subject/26654184/"
+      },
+      {
+        "title": "极度深寒",
+        "url": "https://movie.douban.com/subject/1293515/"
+      },
+      {
+        "title": "鬼灭之刃：无限列车篇",
+        "url": "https://movie.douban.com/subject/34845781/"
+      },
+      {
+        "title": "鬼灭之刃：无限城篇 第一章 猗窝座再袭",
+        "url": "https://movie.douban.com/subject/36524559/"
+      },
+      {
+        "title": "给阿嬷的情书",
+        "url": "https://movie.douban.com/subject/37116446/"
+      },
+      {
+        "title": "九龙城寨之围城",
+        "url": "https://movie.douban.com/subject/24284175/"
+      },
+      {
+        "title": "环太平洋",
+        "url": "https://movie.douban.com/subject/5323968/"
+      }
+    ]
+  },
+  {
+    "id": "series",
+    "title": "电视剧",
+    "english": "TELEVISION",
+    "unit": "部",
+    "items": [
+      {
+        "title": "士兵突击",
+        "url": "https://movie.douban.com/subject/2154096/"
+      },
+      {
+        "title": "弥留之国的爱丽丝",
+        "url": "https://movie.douban.com/subject/34477588/"
+      },
+      {
+        "title": "弥留之国的爱丽丝 第二季",
+        "url": "https://movie.douban.com/subject/35300122/"
+      },
+      {
+        "title": "弥留之国的爱丽丝 第三季",
+        "url": "https://movie.douban.com/subject/36580296/"
+      },
+      {
+        "title": "铁拳教育",
+        "url": "https://movie.douban.com/subject/37071123/"
+      },
+      {
+        "title": "神探狄仁杰",
+        "url": "https://movie.douban.com/subject/2995948/"
+      }
+    ]
+  },
+  {
+    "id": "anime",
+    "title": "动漫",
+    "english": "ANIMATION",
+    "unit": "部",
+    "items": [
+      {
+        "title": "EVA 新世纪福音战士",
+        "url": "https://movie.douban.com/subject/1457573/"
+      },
+      {
+        "title": "差点在迷宫深处被信任的伙伴杀掉，但靠着天赐技能“无限扭蛋”获得等级9999的伙伴，我要向前队友和世界展开复仇＆“给他们好看！”",
+        "url": "https://movie.douban.com/subject/37116453/"
+      },
+      {
+        "title": "鬼灭之刃",
+        "url": "https://movie.douban.com/subject/30210221/"
+      },
+      {
+        "title": "鬼灭之刃 无限列车篇",
+        "url": "https://movie.douban.com/subject/35620761/"
+      },
+      {
+        "title": "鬼灭之刃 游郭篇",
+        "url": "https://movie.douban.com/subject/34813210/"
+      },
+      {
+        "title": "鬼灭之刃 锻刀村篇",
+        "url": "https://movie.douban.com/subject/35769236/"
+      }
+    ]
+  },
+  {
+    "id": "books",
+    "title": "书籍",
+    "english": "BOOKS",
+    "unit": "本",
+    "items": [
+      {
+        "title": "计算机科学导论",
+        "url": "https://book.douban.com/subject/35084853/",
+        "credit": "原书第4版 [美]贝赫鲁兹·佛罗赞(Behrouz Forouzan) 著 吕云翔 杨洪洋 曾洪立 等译"
+      },
+      {
+        "title": "正红旗下",
+        "url": "https://book.douban.com/subject/30198113/",
+        "credit": "老舍 著"
+      },
+      {
+        "title": "航空航天概论(第5版)",
+        "url": "https://book.douban.com/subject/37398241/",
+        "credit": "贾玉红 主编 黄俊 吴永康 编"
+      },
+      {
+        "title": "航空航天概论习题集(第5版)",
+        "credit": "贾玉红 吴永康 编"
+      },
+      {
+        "title": "球状闪电",
+        "url": "https://book.douban.com/subject/26856061/",
+        "credit": "典藏版 刘慈欣 著"
+      },
+      {
+        "title": "骆驼祥子",
+        "url": "https://book.douban.com/subject/30413984/",
+        "credit": "老舍 著"
+      },
+      {
+        "title": "宇宙从何而来",
+        "url": "https://book.douban.com/subject/30247828/",
+        "credit": "傅渥成 作品"
+      },
+      {
+        "title": "宇宙",
+        "url": "https://book.douban.com/subject/35710723/",
+        "credit": "[美] 卡尔·萨根 著 虞北冥 译"
+      },
+      {
+        "title": "三体",
+        "url": "https://book.douban.com/subject/26427702/",
+        "credit": "典藏版 刘慈欣 著"
+      },
+      {
+        "title": "三体II 黑暗森林",
+        "url": "https://book.douban.com/subject/26427703/",
+        "credit": "典藏版 刘慈欣 著"
+      },
+      {
+        "title": "三体III 死神永生",
+        "url": "https://book.douban.com/subject/26427705/",
+        "credit": "典藏版 刘慈欣 著"
+      },
+      {
+        "title": "量子宇宙",
+        "url": "https://book.douban.com/subject/35582672/",
+        "credit": "[英] 布莱恩·考克斯 著 [英] 杰夫·福修 著 王一帆 译"
+      },
+      {
+        "title": "奇点临近",
+        "url": "https://book.douban.com/subject/6855803/",
+        "credit": "(美) Ray Kurzweil 著 李庆诚 董振华 田源 译"
+      },
+      {
+        "title": "超新星纪元",
+        "url": "https://book.douban.com/subject/26692194/",
+        "credit": "典藏版 刘慈欣 著"
+      },
+      {
+        "title": "梦之海 - 刘慈欣科幻短篇小说集II",
+        "url": "https://book.douban.com/subject/26437740/",
+        "credit": "刘慈欣 著"
+      },
+      {
+        "title": "神探狄仁杰 I",
+        "url": "https://book.douban.com/subject/1955166/",
+        "credit": "钱雁秋 著"
+      },
+      {
+        "title": "神探狄仁杰 II",
+        "url": "https://book.douban.com/subject/1935540/",
+        "credit": "钱雁秋 著"
+      }
+    ]
+  }
+]
