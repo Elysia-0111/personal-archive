@@ -1,0 +1,22 @@
+{
+  "name": "personal-study-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsx build.jsx",
+    "dev": "tsx watch --include \"content/**/*\" build.jsx --serve"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "cheerio": "1.2.0",
+    "esbuild": "0.28.2",
+    "tsx": "4.23.15"
+  }
+}
