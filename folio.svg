@@ -1,12 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 236" fill="none">
-<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#c7c9dc"/></pattern></defs>
-<rect width="420" height="236" fill="url(#dots)"/>
-<g stroke="#252971" stroke-width="1.6" stroke-linejoin="round">
-<path d="m56 153 153-73 150 56-153 76Z" fill="#c9cbfc"/>
-<path d="m56 153 150 59v5L56 158Zm150 59 153-76v5l-153 76Z" fill="#a6a8f2"/>
-<path d="m55 130 153-73 150 56-153 76Z" fill="#eef0ff"/>
-<path d="m55 130 150 59v5L55 135Zm150 59 153-76v5l-153 76Z" fill="#b9bcf8"/>
-<path d="m55 102 154-74 150 57-154 76Z" fill="#6965de"/>
-<path d="m55 102 150 59v5L55 107Zm150 59 154-76v5l-154 76Z" fill="#4746b4"/>
-<g stroke="#e5e5ff"><path d="m84 100 122-59 119 45-121 59Z"/><path d="m99 94 120 46M107 90l121 46"/><path d="m164 92 28-14m-18 20 44-21m-34 27 35-17" stroke-width="3"/></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <linearGradient id="ink" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#344c76"/>
+      <stop offset="1" stop-color="#233450"/>
+    </linearGradient>
+    <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse">
+      <path d="M21 0H0v21" stroke="#adc2e1" stroke-opacity=".18"/>
+    </pattern>
+    <pattern id="paper-grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0v12" stroke="#b4bfcb" stroke-width=".65"/>
+    </pattern>
+    <path id="contour" d="M0-42C17-51 24-36 34-24C49-7 39 7 26 17C14 26 15 42-5 40C-22 38-25 24-36 13C-50-1-39-19-27-24C-12-29-16-37 0-42Z"/>
+  </defs>
+
+  <rect width="480" height="300" fill="url(#ink)"/>
+  <rect width="480" height="300" fill="url(#grid)"/>
+  <g stroke="#afc3e1" opacity=".68">
+    <path d="M18 29V18h11m422 0h11v11M18 271v11h11m422 0h11v-11"/>
+    <path d="M51 150h9m-4.5-4.5v9m365-4.5h9m-4.5-4.5v9" opacity=".7"/>
+  </g>
+
+  <g transform="translate(18 18) scale(1.07)" stroke-linejoin="round">
+    <path d="m48 175 155-74 164 60-156 78Z" fill="#15233b" opacity=".46"/>
+    <g stroke="#b9c9df" stroke-dasharray="2 4" opacity=".7">
+      <path d="M55 101v64m154-138v72m150-16v65m-154 10v69"/>
+    </g>
+    <!-- Three leaves retain the silhouette of the original archive mark. -->
+    <g stroke="#172744" stroke-width="1.5">
+      <path d="m56 153 153-73 150 56-153 76Z" fill="#a6b9d3"/>
+      <path d="m56 153 150 59v7L56 160Z" fill="#8098b8"/>
+      <path d="m206 212 153-76v7l-153 76Z" fill="#6984a9"/>
+      <path d="m55 130 153-73 150 56-153 76Z" fill="#d5dfea"/>
+      <path d="m55 130 150 59v8L55 138Z" fill="#adbed4"/>
+      <path d="m205 189 153-76v8l-153 76Z" fill="#91a6c2"/>
+      <path d="m55 102 154-74 150 57-154 76Z" fill="#f6eddb"/>
+      <path d="m55 102 150 59v7L55 109Z" fill="#dac7a6"/>
+      <path d="m205 161 154-76v7l-154 76Z" fill="#b5a68f"/>
+    </g>
+    <path d="m230 156 11-6v20l-5-1-6 7Z" fill="#e58c67" stroke="#9a5d46" stroke-width=".8"/>
+
+    <!-- Ruled, contour-printed cover in the book's own coordinate system. -->
+    <g transform="matrix(1 -.48 1 .38 55 102)">
+      <path d="M0 0h154v9H0Z" fill="#b39170"/>
+      <path d="M0 12h154" stroke="#997f68" stroke-width=".8"/>
+      <rect x="10" y="20" width="134" height="118" fill="url(#paper-grid)" stroke="#78889c" stroke-width="1.1"/>
+      <g transform="translate(78 77) rotate(-16)" stroke="#395472" stroke-width="1.5">
+        <use href="#contour" transform="scale(1.33 1.18)"/>
+        <use href="#contour" transform="translate(1 0) scale(1.10 .97)"/>
+        <use href="#contour" transform="translate(2 0) scale(.87 .76)"/>
+        <use href="#contour" transform="translate(3 -1) scale(.63 .55)"/>
+        <use href="#contour" transform="translate(4 -1) scale(.39 .34)"/>
+        <use href="#contour" transform="translate(4 -2) scale(.17 .15)"/>
+      </g>
+      <path d="M17 28h18m-18 4h10" stroke="#b46749" stroke-width="2"/>
+      <path d="M120 129h16m-16-4v4m8-3v3m8-4v4" stroke="#536780" stroke-width="1.25"/>
+    </g>
+  </g>
 </svg>
